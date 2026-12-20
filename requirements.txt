@@ -1,0 +1,6 @@
+# Runtime (pinned versions tested locally on Python 3.12.7, 2026-12-19)
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+gradium==0.6.5        # live mode only; imported lazily
+torch==2.16.0        # CPU build (https://download.pytorch.org/whl/cpu); acoustic stage only

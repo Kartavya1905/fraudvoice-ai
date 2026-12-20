@@ -1,0 +1,17 @@
+{
+  "detector": "AASIST-L",
+  "weights_sha256": "814331d088032bb4c3fa61cc014789eadeed464209dd094ab3a2dd6ffbdce27a",
+  "fitted_on": "dev split only",
+  "usable": false,
+  "dev_auc": 0.6325,
+  "dev_eer": 0.35,
+  "eer_threshold": 0.0374,
+  "spoof_below": -0.0695,
+  "bonafide_above": 0.1444,
+  "rule": [
+    "  * thresholds are fitted on the dev split only;",
+    "  * the detector counts as usable only if dev ROC-AUC >= 0.70;",
+    "  * uncertain band = dev EER threshold +/- 25 % of |median_bona - median_spoof| (dev);",
+    "  * the test split is scored once with those frozen thresholds."
+  ]
+}

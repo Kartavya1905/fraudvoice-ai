@@ -1,0 +1,113 @@
+{
+  "kind": "stt",
+  "created_utc": "2026-12-19T22:24:18+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "status": "AVAILABLE",
+  "transcript": "Hey, it's me again. Did you get my message? We need to talk about the thing. Call me when you can.",
+  "segments": [
+    {
+      "text": "Hey,",
+      "start_s": 0.0,
+      "end_s": 0.0
+    },
+    {
+      "text": "it's me",
+      "start_s": 0.32,
+      "end_s": 0.32
+    },
+    {
+      "text": "again.",
+      "start_s": 0.8,
+      "end_s": 0.8
+    },
+    {
+      "text": "Did",
+      "start_s": 1.28,
+      "end_s": 1.28
+    },
+    {
+      "text": "you",
+      "start_s": 1.76,
+      "end_s": 1.76
+    },
+    {
+      "text": "get",
+      "start_s": 1.92,
+      "end_s": 1.92
+    },
+    {
+      "text": "my",
+      "start_s": 2.08,
+      "end_s": 2.08
+    },
+    {
+      "text": "message?",
+      "start_s": 2.24,
+      "end_s": 2.24
+    },
+    {
+      "text": "We",
+      "start_s": 2.56,
+      "end_s": 2.56
+    },
+    {
+      "text": "need",
+      "start_s": 3.2,
+      "end_s": 3.2
+    },
+    {
+      "text": "to",
+      "start_s": 3.36,
+      "end_s": 3.36
+    },
+    {
+      "text": "talk",
+      "start_s": 3.52,
+      "end_s": 3.52
+    },
+    {
+      "text": "about",
+      "start_s": 3.76,
+      "end_s": 3.76
+    },
+    {
+      "text": "the",
+      "start_s": 3.92,
+      "end_s": 3.92
+    },
+    {
+      "text": "thing.",
+      "start_s": 4.08,
+      "end_s": 4.08
+    },
+    {
+      "text": "Call",
+      "start_s": 4.32,
+      "end_s": 4.32
+    },
+    {
+      "text": "me",
+      "start_s": 4.8,
+      "end_s": 4.8
+    },
+    {
+      "text": "when you",
+      "start_s": 4.96,
+      "end_s": 4.96
+    },
+    {
+      "text": "can.",
+      "start_s": 5.12,
+      "end_s": 5.12
+    }
+  ],
+  "provider": "gradium",
+  "origin": "LIVE",
+  "request_id": "VjKecNtx6jU",
+  "language": "en",
+  "latency_ms": 1791.1,
+  "estimated_credits": 12.0,
+  "limitations": [],
+  "error_code": "NONE"
+}

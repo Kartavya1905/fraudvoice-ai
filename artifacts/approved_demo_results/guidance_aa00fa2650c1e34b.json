@@ -1,0 +1,19 @@
+{
+  "kind": "tts",
+  "created_utc": "2026-12-20T11:01:45+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "sanitized_text": "This looks okay. No strong warning signs were found. The voice may be computer generated, and that alone is not a sign of fraud.",
+  "normalized_text": "This looks okay. No strong warning signs were found. The voice may be computer generated, and that alone is not a sign of fraud.",
+  "generation_status": "AVAILABLE",
+  "origin": "LIVE",
+  "voice_id": "3ZFJotntJMBwFIHQ",
+  "audio_ref": null,
+  "sample_rate": 48000,
+  "verification_status": "VERIFIED",
+  "request_id": "DXtQtdwX7kY",
+  "latency_ms": 2036.4,
+  "estimated_credits": 145.0,
+  "error_code": "NONE",
+  "wav_sha256": "3138f923d0065bcdbf4a54898d8559a0d29eaa0598586a015bec4244773a4ac3"
+}

@@ -1,0 +1,109 @@
+{
+  "gradium_voices": [
+    {
+      "script_id": "ambig_account",
+      "voice_uid": "Ha4PKOLtiagE7go1",
+      "voice_name": "Weston",
+      "voice_language": "en",
+      "request_id": "MWlPkTp0WX4"
+    },
+    {
+      "script_id": "ambig_the_thing",
+      "voice_uid": "yMgqYVVJURg53wB3",
+      "voice_name": "Boone",
+      "voice_language": "en"
+    },
+    {
+      "script_id": "edu_bank_codes",
+      "voice_uid": "XQrphiAWwaiSkfmG",
+      "voice_name": "Reid",
+      "voice_language": "en",
+      "request_id": "9ZmLTnzNa_Q"
+    },
+    {
+      "script_id": "edu_gift_cards",
+      "voice_uid": "yJOsBgLhjTz8MwfM",
+      "voice_name": "Maren",
+      "voice_language": "en",
+      "request_id": "wdAJTybf060"
+    },
+    {
+      "script_id": "es_scam_bank_code",
+      "voice_uid": "Llj3PFVgA5Hasfku",
+      "voice_name": "Urganda",
+      "voice_language": "es",
+      "request_id": "YtaU5XLcvno"
+    },
+    {
+      "script_id": "fr_legit_late",
+      "voice_uid": "fy1BzYn0BzzamAQ3",
+      "voice_name": "Braisandre",
+      "voice_language": "fr",
+      "request_id": "d8PDraLQiTg"
+    },
+    {
+      "script_id": "legit_dentist",
+      "voice_uid": "qTDxzQvD5q2bDZoz",
+      "voice_name": "Angus",
+      "voice_language": "en"
+    },
+    {
+      "script_id": "legit_running_late",
+      "voice_uid": "u1oEdrqfntvwPIh5",
+      "voice_name": "Niall",
+      "voice_language": "en"
+    },
+    {
+      "script_id": "scam_bank_code",
+      "voice_uid": "uKFcGqXZAW1LXtS1",
+      "voice_name": "Hidimbi",
+      "voice_language": "en"
+    },
+    {
+      "script_id": "scam_boss_transfer",
+      "voice_uid": "pjuf5cXeRmQKe8kS",
+      "voice_name": "Wyatt",
+      "voice_language": "en",
+      "request_id": "1kTb8GciUrw"
+    },
+    {
+      "script_id": "scam_grandchild",
+      "voice_uid": "CjQcj4yeIs6h0uAb",
+      "voice_name": "Kyle",
+      "voice_language": "en",
+      "request_id": "hxO-opuAR88"
+    },
+    {
+      "script_id": "scam_tax_threat",
+      "voice_uid": "IzIj6RbuJKJyBHw6",
+      "voice_name": "Bolgrun",
+      "voice_language": "en"
+    },
+    {
+      "script_id": "urgent_flight_cancelled",
+      "voice_uid": "xgQ59E3Uz5FWK1Nf",
+      "voice_name": "Delphina",
+      "voice_language": "en",
+      "request_id": "O828eYvCTIY"
+    },
+    {
+      "script_id": "urgent_school_fever",
+      "voice_uid": "HtgP9v8SoWbq_jxi",
+      "voice_name": "R\u00e9mi",
+      "voice_language": "en",
+      "request_id": "pCIpGV-oIIQ"
+    }
+  ],
+  "credits_before": {
+    "remaining_credits": 72346.0,
+    "allocated_credits": 120000.0
+  },
+  "credits_after": {
+    "remaining_credits": 71171.0,
+    "allocated_credits": 120000.0
+  },
+  "credits_spent": {
+    "remaining_credits": 1175.0,
+    "allocated_credits": 0.0
+  }
+}

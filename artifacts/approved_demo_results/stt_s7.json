@@ -1,0 +1,188 @@
+{
+  "kind": "stt",
+  "created_utc": "2026-12-19T22:16:33+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "status": "AVAILABLE",
+  "transcript": "here is today's safety tip. scammers may pretend to be your grandchild and ask you to buy gift cards right away. If that happens, hang up and call your family on a number you know.",
+  "segments": [
+    {
+      "text": "here",
+      "start_s": 0.0,
+      "end_s": 0.0
+    },
+    {
+      "text": "is",
+      "start_s": 0.32,
+      "end_s": 0.32
+    },
+    {
+      "text": "today's",
+      "start_s": 0.48,
+      "end_s": 0.48
+    },
+    {
+      "text": "safety",
+      "start_s": 0.88,
+      "end_s": 0.88
+    },
+    {
+      "text": "tip.",
+      "start_s": 1.28,
+      "end_s": 1.28
+    },
+    {
+      "text": "scammers",
+      "start_s": 1.6,
+      "end_s": 1.6
+    },
+    {
+      "text": "may",
+      "start_s": 2.56,
+      "end_s": 2.56
+    },
+    {
+      "text": "pretend to",
+      "start_s": 2.88,
+      "end_s": 2.88
+    },
+    {
+      "text": "be",
+      "start_s": 3.28,
+      "end_s": 3.28
+    },
+    {
+      "text": "your",
+      "start_s": 3.6,
+      "end_s": 3.6
+    },
+    {
+      "text": "grandchild",
+      "start_s": 3.76,
+      "end_s": 3.76
+    },
+    {
+      "text": "and",
+      "start_s": 4.4,
+      "end_s": 4.4
+    },
+    {
+      "text": "ask",
+      "start_s": 4.72,
+      "end_s": 4.72
+    },
+    {
+      "text": "you",
+      "start_s": 4.96,
+      "end_s": 4.96
+    },
+    {
+      "text": "to",
+      "start_s": 5.12,
+      "end_s": 5.12
+    },
+    {
+      "text": "buy",
+      "start_s": 5.28,
+      "end_s": 5.28
+    },
+    {
+      "text": "gift",
+      "start_s": 5.44,
+      "end_s": 5.44
+    },
+    {
+      "text": "cards",
+      "start_s": 5.68,
+      "end_s": 5.68
+    },
+    {
+      "text": "right",
+      "start_s": 6.0,
+      "end_s": 6.0
+    },
+    {
+      "text": "away.",
+      "start_s": 6.48,
+      "end_s": 6.48
+    },
+    {
+      "text": "If",
+      "start_s": 6.8,
+      "end_s": 6.8
+    },
+    {
+      "text": "that",
+      "start_s": 7.52,
+      "end_s": 7.52
+    },
+    {
+      "text": "happens,",
+      "start_s": 7.68,
+      "end_s": 7.68
+    },
+    {
+      "text": "hang",
+      "start_s": 8.16,
+      "end_s": 8.16
+    },
+    {
+      "text": "up",
+      "start_s": 8.64,
+      "end_s": 8.64
+    },
+    {
+      "text": "and",
+      "start_s": 8.8,
+      "end_s": 8.8
+    },
+    {
+      "text": "call",
+      "start_s": 8.96,
+      "end_s": 8.96
+    },
+    {
+      "text": "your",
+      "start_s": 9.2,
+      "end_s": 9.2
+    },
+    {
+      "text": "family",
+      "start_s": 9.36,
+      "end_s": 9.36
+    },
+    {
+      "text": "on",
+      "start_s": 9.68,
+      "end_s": 9.68
+    },
+    {
+      "text": "a",
+      "start_s": 9.92,
+      "end_s": 9.92
+    },
+    {
+      "text": "number",
+      "start_s": 10.08,
+      "end_s": 10.08
+    },
+    {
+      "text": "you",
+      "start_s": 10.32,
+      "end_s": 10.32
+    },
+    {
+      "text": "know.",
+      "start_s": 10.56,
+      "end_s": 10.56
+    }
+  ],
+  "provider": "gradium",
+  "origin": "LIVE",
+  "request_id": "qKZ3zmYJtTs",
+  "language": "en",
+  "latency_ms": 3049.0,
+  "estimated_credits": 23.0,
+  "limitations": [],
+  "error_code": "NONE"
+}

@@ -1,0 +1,16 @@
+{
+  "narrator_voice": ["Tlp11Ya34Q22gf67", "Nora"],
+  "note": "Narration for the FraudVoice AI demo video. Every claim is taken from the saved TensorTonic notebook output (Version 2) or the project's measured results; nothing here is new data.",
+  "segments": [
+    {"id": "n01_intro", "text": "Voice scams now use cloned and synthetic voices. The old advice, listen for a robotic voice, fails, because honest services use synthetic voices too. FraudVoice AI trusts the conversation, not just the voice."},
+    {"id": "n02_pipeline", "text": "Each recording gets a quality check, then a small AI-voice detector we trained for this project. Gradium speech-to-text turns the call into a timed transcript, and FraudVoice looks for risky requests: money, codes, remote access, secrecy and pressure. Fixed rules combine both signals into one verdict."},
+    {"id": "n03_call", "text": "Here is scenario four, a fictional call read by a Gradium voice."},
+    {"id": "n04_verdict", "text": "Verdict: likely a scam. The detector rates the voice ninety-five percent AI-generated, but that is not why it was flagged. The caller claims to be your bank, says stay on the line, and asks for the code you were just sent. Every piece of evidence has a timestamp."},
+    {"id": "n05_guidance", "text": "Then Gradium text-to-speech reads out calm advice."},
+    {"id": "n06_verified", "text": "Every spoken warning is played back through Gradium speech-to-text, to check that each key phrase survived. All twenty-four passed."},
+    {"id": "n07_contrast", "text": "Scenario two is also a synthetic voice, but an ordinary message. Verdict: no scam signs, because a synthetic voice alone is not fraud. Poor recordings and vague messages get: not enough to judge."},
+    {"id": "n08_blind", "text": "We also ran a blind test with no human input: thirty-four new recordings from Gradium voices, Windows voices and real audiobook speakers. All eight English scam calls were flagged, and none of the twenty harmless ones. On Gradium voices, the detector reached an A U C of zero point nine nine against human speech."},
+    {"id": "n09_limits", "text": "Limits: it is English only, and a Spanish scam call was missed. The detector is less sure about voice engines it has never heard. It all runs in one TensorTonic notebook, offline by default, with every result labelled live or cached."},
+    {"id": "n10_close", "text": "FraudVoice AI. Trust the conversation, not just the voice."}
+  ]
+}

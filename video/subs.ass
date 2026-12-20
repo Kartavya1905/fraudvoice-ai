@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narr,Segoe UI,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,0,2,80,80,34,1
+Style: Clip,Segoe UI,38,&H004DB8FF,&H004DB8FF,&H00000000,&H64000000,0,1,0,0,100,100,0,0,1,2,0,2,80,80,34,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.80,0:00:04.11,Narr,,0,0,0,,Voice scams now use cloned and synthetic voices.
+Dialogue: 0,0:00:04.13,0:00:09.53,Narr,,0,0,0,,The old advice, listen for a robotic voice, fails, because honest services use
+Dialogue: 0,0:00:09.55,0:00:14.60,Narr,,0,0,0,,synthetic voices too. FraudVoice AI trusts the conversation, not just the
+Dialogue: 0,0:00:14.62,0:00:15.34,Narr,,0,0,0,,voice.
+Dialogue: 0,0:00:15.54,0:00:20.69,Narr,,0,0,0,,Each recording gets a quality check, then a small AI-voice detector we trained
+Dialogue: 0,0:00:20.71,0:00:25.20,Narr,,0,0,0,,for this project. Gradium speech-to-text turns the call into a timed
+Dialogue: 0,0:00:25.22,0:00:30.04,Narr,,0,0,0,,transcript, and FraudVoice looks for risky requests: money, codes, remote
+Dialogue: 0,0:00:30.06,0:00:34.75,Narr,,0,0,0,,access, secrecy and pressure. Fixed rules combine both signals into one
+Dialogue: 0,0:00:34.77,0:00:35.60,Narr,,0,0,0,,verdict.
+Dialogue: 0,0:00:35.90,0:00:40.60,Narr,,0,0,0,,Here is scenario 4, a fictional call read by a Gradium voice.
+Dialogue: 0,0:00:40.70,0:00:44.63,Clip,,0,0,0,,Call (Gradium voice): Hello, this is the security team at your bank.
+Dialogue: 0,0:00:44.65,0:00:49.51,Clip,,0,0,0,,We have seen unusual activity, so stay on the line and tell me the six-digit code we
+Dialogue: 0,0:00:49.53,0:00:51.40,Clip,,0,0,0,,just texted you right away.
+Dialogue: 0,0:00:51.80,0:00:56.85,Narr,,0,0,0,,Verdict: likely a scam. The detector rates the voice 95% AI-generated, but
+Dialogue: 0,0:00:56.87,0:01:02.06,Narr,,0,0,0,,that is not why it was flagged. The caller claims to be your bank, says stay
+Dialogue: 0,0:01:02.08,0:01:05.76,Narr,,0,0,0,,on the line, and asks for the code you were just sent.
+Dialogue: 0,0:01:05.78,0:01:08.82,Narr,,0,0,0,,Every piece of evidence has a timestamp.
+Dialogue: 0,0:01:09.12,0:01:13.10,Narr,,0,0,0,,Then Gradium text-to-speech reads out calm advice.
+Dialogue: 0,0:01:13.20,0:01:16.04,Clip,,0,0,0,,FraudVoice spoken warning (Gradium voice): Warning.
+Dialogue: 0,0:01:16.06,0:01:20.80,Clip,,0,0,0,,This message shows signs of a scam: it asks for a code or password, the caller claims
+Dialogue: 0,0:01:20.82,0:01:24.84,Clip,,0,0,0,,to be someone you would trust, and it tells you not to hang up or check.
+Dialogue: 0,0:01:24.86,0:01:27.25,Clip,,0,0,0,,Do not send money, gift cards, or any code.
+Dialogue: 0,0:01:27.27,0:01:30.54,Clip,,0,0,0,,Hang up, and call back on a number you already trust.
+Dialogue: 0,0:01:30.94,0:01:36.43,Narr,,0,0,0,,We also ran a blind test with no human input: 34 new recordings from Gradium
+Dialogue: 0,0:01:36.45,0:01:40.12,Narr,,0,0,0,,voices, Windows voices and real audiobook speakers.
+Dialogue: 0,0:01:40.14,0:01:45.33,Narr,,0,0,0,,All 8 English scam calls were flagged, and none of the 20 harmless ones.
+Dialogue: 0,0:01:45.35,0:01:51.16,Narr,,0,0,0,,On Gradium voices, the detector reached an AUC of 0.99 against human speech.
+Dialogue: 0,0:01:51.66,0:01:56.28,Narr,,0,0,0,,FraudVoice AI. Trust the conversation, not just the voice.

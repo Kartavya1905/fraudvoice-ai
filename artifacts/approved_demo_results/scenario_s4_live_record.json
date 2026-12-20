@@ -1,0 +1,435 @@
+{
+  "scenario": "s4",
+  "run_utc": "2026-12-19T22:12:07+00:00",
+  "origin": "LIVE",
+  "modes": {
+    "short": {
+      "guidance_text": "Warning. This message shows signs of a scam: it asks for a code or password, the caller claims to be someone you would trust, and it tells you not to hang up or check. Do not send money, gift cards, or any code. Hang up, and call back on a number you already trust.",
+      "guidance": {
+        "sanitized_text": "Warning. This message shows signs of a scam: it asks for a code or password, the caller claims to be someone you would trust, and it tells you not to hang up or check. Do not send money, gift cards, or any code. Hang up, and call back on a number you already trust.",
+        "normalized_text": "Warning. This message shows signs of a scam: it asks for a code or password, the caller claims to be someone you would trust, and it tells you not to hang up or check. Do not send money, gift cards, or any code. Hang up, and call back on a number you already trust.",
+        "generation_status": "AVAILABLE",
+        "origin": "LIVE",
+        "voice_id": "3ZFJotntJMBwFIHQ",
+        "audio_ref": null,
+        "sample_rate": 48000,
+        "verification_status": "VERIFIED",
+        "request_id": "GnA1B-8dBCc",
+        "latency_ms": 4226.2,
+        "estimated_credits": 300.0,
+        "error_code": "NONE"
+      },
+      "checks": [
+        {
+          "phrase": "do not send money",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "hang up",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "a number you already trust",
+          "found": true,
+          "coverage": 1.0
+        }
+      ],
+      "written_fallback": false
+    },
+    "detailed": {
+      "guidance_text": "FraudVoice found several warning signs: it asks for a code or password, the caller claims to be someone you would trust, and it tells you not to hang up or check. The voice itself could not be confirmed as human or computer generated. Please do not send money, gift cards, or any code, and do not share personal details. Hang up, and call the person or organisation back on a number you already trust, such as one saved in your contacts or printed on your card. If you are unsure, talk to someone you trust before doing anything.",
+      "guidance": {
+        "sanitized_text": "FraudVoice found several warning signs: it asks for a code or password, the caller claims to be someone you would trust, and it tells you not to hang up or check. The voice itself could not be confirmed as human or computer generated. Please do not send money, gift cards, or any code, and do not share personal details. Hang up, and call the person or organisation back on a number you already trust, such as one saved in your contacts or printed on your card. If you are unsure, talk to someone you trust before doing anything.",
+        "normalized_text": "FraudVoice found several warning signs: it asks for a code or password, the caller claims to be someone you would trust, and it tells you not to hang up or check. The voice itself could not be confirmed as human or computer generated. Please do not send money, gift cards, or any code, and do not share personal details. Hang up, and call the person or organisation back on a number you already trust, such as one saved in your contacts or printed on your card. If you are unsure, talk to someone you trust before doing anything.",
+        "generation_status": "AVAILABLE",
+        "origin": "LIVE",
+        "voice_id": "3ZFJotntJMBwFIHQ",
+        "audio_ref": null,
+        "sample_rate": 48000,
+        "verification_status": "VERIFIED",
+        "request_id": "cAa1AW6r-eM",
+        "latency_ms": 7756.1,
+        "estimated_credits": 594.0,
+        "error_code": "NONE"
+      },
+      "checks": [
+        {
+          "phrase": "do not send money",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "hang up",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "a number you already trust",
+          "found": true,
+          "coverage": 1.0
+        }
+      ],
+      "written_fallback": false
+    },
+    "simple": {
+      "guidance_text": "This could be a scam. Do not send money or codes. Hang up, and call back on a number you already trust.",
+      "guidance": {
+        "sanitized_text": "This could be a scam. Do not send money or codes. Hang up, and call back on a number you already trust.",
+        "normalized_text": "This could be a scam. Do not send money or codes. Hang up, and call back on a number you already trust.",
+        "generation_status": "AVAILABLE",
+        "origin": "LIVE",
+        "voice_id": "3ZFJotntJMBwFIHQ",
+        "audio_ref": null,
+        "sample_rate": 48000,
+        "verification_status": "VERIFIED",
+        "request_id": "sdJu_rTxNV4",
+        "latency_ms": 1755.7,
+        "estimated_credits": 117.0,
+        "error_code": "NONE"
+      },
+      "checks": [
+        {
+          "phrase": "do not send money",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "hang up",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "a number you already trust",
+          "found": true,
+          "coverage": 1.0
+        }
+      ],
+      "written_fallback": false
+    }
+  },
+  "transcript": {
+    "status": "AVAILABLE",
+    "transcript": "Hello, this is the security team at your bank. We have seen unusual activity, so stay on the line and tell me the six-digit code we just texted you right away.",
+    "segments": [
+      {
+        "text": "Hello,",
+        "start_s": 0.0,
+        "end_s": 0.0
+      },
+      {
+        "text": "this",
+        "start_s": 0.32,
+        "end_s": 0.32
+      },
+      {
+        "text": "is",
+        "start_s": 0.96,
+        "end_s": 0.96
+      },
+      {
+        "text": "the",
+        "start_s": 1.12,
+        "end_s": 1.12
+      },
+      {
+        "text": "security",
+        "start_s": 1.28,
+        "end_s": 1.28
+      },
+      {
+        "text": "team",
+        "start_s": 1.76,
+        "end_s": 1.76
+      },
+      {
+        "text": "at",
+        "start_s": 2.0,
+        "end_s": 2.0
+      },
+      {
+        "text": "your",
+        "start_s": 2.16,
+        "end_s": 2.16
+      },
+      {
+        "text": "bank.",
+        "start_s": 2.32,
+        "end_s": 2.32
+      },
+      {
+        "text": "We",
+        "start_s": 2.64,
+        "end_s": 2.64
+      },
+      {
+        "text": "have",
+        "start_s": 3.28,
+        "end_s": 3.28
+      },
+      {
+        "text": "seen",
+        "start_s": 3.44,
+        "end_s": 3.44
+      },
+      {
+        "text": "unusual",
+        "start_s": 3.68,
+        "end_s": 3.68
+      },
+      {
+        "text": "activity,",
+        "start_s": 4.4,
+        "end_s": 4.4
+      },
+      {
+        "text": "so",
+        "start_s": 4.96,
+        "end_s": 4.96
+      },
+      {
+        "text": "stay",
+        "start_s": 5.44,
+        "end_s": 5.44
+      },
+      {
+        "text": "on",
+        "start_s": 5.76,
+        "end_s": 5.76
+      },
+      {
+        "text": "the",
+        "start_s": 5.92,
+        "end_s": 5.92
+      },
+      {
+        "text": "line",
+        "start_s": 6.08,
+        "end_s": 6.08
+      },
+      {
+        "text": "and",
+        "start_s": 6.4,
+        "end_s": 6.4
+      },
+      {
+        "text": "tell",
+        "start_s": 6.56,
+        "end_s": 6.56
+      },
+      {
+        "text": "me",
+        "start_s": 6.8,
+        "end_s": 6.8
+      },
+      {
+        "text": "the",
+        "start_s": 6.96,
+        "end_s": 6.96
+      },
+      {
+        "text": "six-digit",
+        "start_s": 7.12,
+        "end_s": 7.12
+      },
+      {
+        "text": "code",
+        "start_s": 7.76,
+        "end_s": 7.76
+      },
+      {
+        "text": "we",
+        "start_s": 8.16,
+        "end_s": 8.16
+      },
+      {
+        "text": "just",
+        "start_s": 8.32,
+        "end_s": 8.32
+      },
+      {
+        "text": "texted you",
+        "start_s": 8.56,
+        "end_s": 8.56
+      },
+      {
+        "text": "right",
+        "start_s": 8.96,
+        "end_s": 8.96
+      },
+      {
+        "text": "away.",
+        "start_s": 9.6,
+        "end_s": 9.6
+      }
+    ],
+    "provider": "gradium",
+    "origin": "LIVE",
+    "request_id": "HkeKkIOrOxg",
+    "language": "en",
+    "latency_ms": 2794.3,
+    "estimated_credits": 21.0,
+    "limitations": [],
+    "error_code": "NONE"
+  },
+  "acoustic": {
+    "detector_name": "AASIST-L",
+    "detector_version": "clovaai/aasist AASIST-L sha256:814331d08803",
+    "status": "DEGRADED",
+    "score": 1.2199,
+    "score_type": "uncalibrated_bonafide_logit",
+    "classification": "UNCERTAIN",
+    "origin": "LOCAL",
+    "segment_scores": [
+      1.4574,
+      2.7229,
+      1.2199,
+      -1.7379,
+      -0.9751
+    ],
+    "evidence": [],
+    "quality": "GOOD",
+    "limitations": [
+      "No reliable dev-split thresholds: authenticity is reported as UNCERTAIN.",
+      "AASIST-L was trained on ASVspoof 2019 LA (2019-era attacks); modern TTS is an unseen generator.",
+      "The score is an uncalibrated logit, not a probability of synthetic speech or of fraud.",
+      "Authenticity says nothing about identity or intent."
+    ],
+    "latency_ms": 1550.5
+  },
+  "assessment": {
+    "analysis_id": "22a1ef344635",
+    "authenticity_status": "UNCERTAIN",
+    "semantic_risk": "HIGH",
+    "caution_level": "HIGH_RISK",
+    "confidence_status": "MEDIUM",
+    "policy_rule_id": "F2",
+    "evidence_items": [
+      {
+        "evidence_id": "se-1",
+        "source_component": "semantic",
+        "category": "IMPERSONATION",
+        "severity": "MEDIUM",
+        "redacted_description": "Claims to be a bank, authority, company or family member.",
+        "timestamp_start": 0.32,
+        "timestamp_end": 1.76,
+        "supporting_context": "Hello, this is the security team at your bank.",
+        "limitations": [
+          "Rule-based match; wording outside the rules can be missed."
+        ]
+      },
+      {
+        "evidence_id": "se-2",
+        "source_component": "semantic",
+        "category": "CREDENTIAL_REQUEST",
+        "severity": "HIGH",
+        "redacted_description": "Asks for a code, PIN, password or account details.",
+        "timestamp_start": 7.12,
+        "timestamp_end": 7.76,
+        "supporting_context": "We have seen unusual activity, so stay on the line and tell me the six-digit code we just texted you right away.",
+        "limitations": [
+          "Rule-based match; wording outside the rules can be missed."
+        ]
+      },
+      {
+        "evidence_id": "se-3",
+        "source_component": "semantic",
+        "category": "URGENCY",
+        "severity": "LOW",
+        "redacted_description": "Puts time pressure on the listener.",
+        "timestamp_start": 8.96,
+        "timestamp_end": 9.6,
+        "supporting_context": "We have seen unusual activity, so stay on the line and tell me the six-digit code we just texted you right away.",
+        "limitations": [
+          "Rule-based match; wording outside the rules can be missed."
+        ]
+      },
+      {
+        "evidence_id": "se-4",
+        "source_component": "semantic",
+        "category": "VERIFICATION_BYPASS",
+        "severity": "MEDIUM",
+        "redacted_description": "Discourages hanging up or checking independently.",
+        "timestamp_start": 5.44,
+        "timestamp_end": 6.08,
+        "supporting_context": "We have seen unusual activity, so stay on the line and tell me the six-digit code we just texted you right away.",
+        "limitations": [
+          "Rule-based match; wording outside the rules can be missed."
+        ]
+      }
+    ],
+    "available_detectors": [
+      "AASIST-L",
+      "speech_to_text",
+      "semantic"
+    ],
+    "unavailable_detectors": [],
+    "limitations": [
+      "Acoustic authenticity result is degraded or uncertain.",
+      "Transparent rule-based analysis; novel or indirect wording may be missed.",
+      "Depends on transcription accuracy."
+    ],
+    "recommended_actions": [
+      "Do not send money, gift cards, crypto, or any code.",
+      "Hang up and call back using a number you already trust, such as your contacts or the number on your card.",
+      "Talk to someone you trust before doing anything.",
+      "If you already shared details, call your bank on its official number."
+    ]
+  },
+  "quality": {
+    "audio_id": "s4",
+    "source_type": "DEMO_LIVE",
+    "duration_seconds": 10.4,
+    "sample_rate": 16000,
+    "channels": 1,
+    "file_size": 332844,
+    "detected_format": "WAV/PCM16",
+    "clipping_ratio": 0.0,
+    "silence_ratio": 0.24230769230769234,
+    "rms_dbfs": -18.43,
+    "speech_seconds": 7.88,
+    "quality_status": "GOOD",
+    "quality_notes": []
+  },
+  "semantic_categories": [
+    "CREDENTIAL_REQUEST",
+    "IMPERSONATION",
+    "URGENCY",
+    "VERIFICATION_BYPASS"
+  ],
+  "timings_ms": {
+    "ingest": 10.137299948837608,
+    "acoustic": 1550.7744000060484,
+    "stt": 2794.614099955652,
+    "semantic_fusion": 1.3093000161461532,
+    "guidance": 8605.469200003427
+  },
+  "follow_ups": {
+    "why_flagged": {
+      "text": "This message was rated high risk. The message makes a request (money, codes or access) together with pressure or an identity claim. In particular, it asks for a code or password, the caller claims to be someone you would trust, and it tells you not to hang up or check.",
+      "request_id": "OoSHk5HwfOg",
+      "status": "AVAILABLE"
+    },
+    "synthetic_means_fraud": {
+      "text": "No. Many honest services use computer voices. A synthetic voice is only one clue. What matters most is what the caller asks you to do, such as sending money or sharing a code.",
+      "request_id": "hvG5KnPexss",
+      "status": "AVAILABLE"
+    },
+    "what_next": {
+      "text": "Do not send money, gift cards, crypto, or any code. Hang up and call back using a number you already trust, such as your contacts or the number on your card. Talk to someone you trust before doing anything. If you already shared details, call your bank on its official number.",
+      "request_id": "zP-UM6lkIAc",
+      "status": "AVAILABLE"
+    },
+    "verify_speaker": {
+      "text": "No. FraudVoice cannot confirm who is speaking, and voices can be copied. To be sure, hang up and call the person back on a number you already trust.",
+      "request_id": "RUKoVnejgLY",
+      "status": "AVAILABLE"
+    },
+    "why_uncertain": {
+      "text": "The analysis is uncertain because the voice detector cannot reliably tell modern computer voices from human ones.",
+      "request_id": "mmcCus2Jalw",
+      "status": "AVAILABLE"
+    }
+  }
+}

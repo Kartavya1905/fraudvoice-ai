@@ -1,0 +1,139 @@
+inv-001 original: cWER 0.182 tokens 16/24
+inv-001 normalized: cWER 0.127 tokens 17/24
+inv-002 original: cWER 0.141 tokens 16/22
+inv-002 normalized: cWER 0.099 tokens 19/22
+rx-001 original: cWER 0.293 tokens 12/15
+rx-001 normalized: cWER 0.390 tokens 13/15
+rx-002 original: cWER 0.250 tokens 5/10
+rx-002 normalized: cWER 0.273 tokens 6/10
+bk-001 original: cWER 0.236 tokens 12/15
+bk-001 normalized: cWER 0.200 tokens 13/15
+bk-002 original: cWER 0.361 tokens 11/18
+bk-002 normalized: cWER 0.230 tokens 13/18
+bk-003 original: cWER 0.188 tokens 13/14
+bk-003 normalized: cWER 0.188 tokens 13/14
+name-001 original: cWER 0.727 tokens 0/10
+name-002 original: cWER 0.455 tokens 9/17
+name-003 original: cWER 0.391 tokens 2/6
+paper-001 original: cWER 0.814 tokens 5/9
+paper-001 normalized: cWER 0.721 tokens 4/9
+paper-002 original: cWER 0.333 tokens 8/8
+paper-002 normalized: cWER 0.333 tokens 8/8
+paper-003 original: cWER 0.460 tokens 8/9
+paper-003 normalized: cWER 0.340 tokens 8/9
+paper-004 original: cWER 0.348 tokens 11/13
+paper-004 normalized: cWER 0.370 tokens 11/13
+paper-005 original: cWER 0.742 tokens 1/2
+paper-005 normalized: cWER 0.903 tokens 1/2
+code-001 original: cWER 0.710 tokens 2/2
+code-001 normalized: cWER 0.677 tokens 2/2
+code-002 original: cWER 1.067 tokens 2/3
+code-002 normalized: cWER 1.000 tokens 2/3
+code-003 original: cWER 0.409 tokens 4/7
+code-003 normalized: cWER 0.250 tokens 7/7
+doc-001 original: cWER 0.548 tokens 7/9
+doc-001 normalized: cWER 0.595 tokens 7/9
+doc-002 original: cWER 0.619 tokens 7/8
+doc-002 normalized: cWER 0.548 tokens 8/8
+abbr-001 original: cWER 0.222 tokens 12/13
+abbr-001 normalized: cWER 0.250 tokens 12/13
+abbr-002 original: cWER 0.317 tokens 13/17
+abbr-002 normalized: cWER 0.390 tokens 12/17
+num-001 original: cWER 0.333 tokens 7/11
+num-001 normalized: cWER 0.182 tokens 9/11
+num-002 original: cWER 0.304 tokens 15/19
+num-002 normalized: cWER 0.316 tokens 12/19
+num-003 original: cWER 0.560 tokens 6/13
+num-003 normalized: cWER 0.160 tokens 11/13
+long-001 original: cWER 0.045 tokens 5/6
+long-001 normalized: cWER 0.071 tokens 4/6
+long-002 original: cWER 0.012 tokens 1/2
+long-003 original: cWER 0.037 tokens 2/3
+long-003 normalized: cWER 0.037 tokens 2/3
+mixed-001 original: cWER 0.283 tokens 13/17
+mixed-001 normalized: cWER 0.261 tokens 14/17
+mixed-002 original: cWER 0.340 tokens 9/13
+mixed-002 normalized: cWER 0.447 tokens 7/13
+conv-001-t1 original: cWER 0.000 tokens 2/2
+conv-001-t1 normalized: cWER 0.000 tokens 2/2
+conv-001-t2 original: cWER 0.375 tokens 0/1
+conv-001-t2 normalized: cWER 0.375 tokens 0/1
+conv-001-t3 original: cWER 0.000 tokens 0/0
+conv-001-t4 original: cWER 0.083 tokens 0/1
+conv-002-t1 original: cWER 0.167 tokens 5/6
+conv-002-t1 normalized: cWER 0.133 tokens 6/6
+conv-002-t2 original: cWER 0.000 tokens 0/0
+conv-002-t3 original: cWER 0.000 tokens 1/1
+conv-002-t3 normalized: cWER 0.000 tokens 1/1
+conv-003-t1 original: cWER 0.308 tokens 0/0
+conv-003-t2 original: cWER 0.333 tokens 0/0
+conv-003-t3 original: cWER 0.125 tokens 0/1
+{
+ "original": {
+  "n": 40,
+  "mean_canonical_wer": 0.32791679548442065,
+  "critical_tokens": 347,
+  "critical_preserved": 242,
+  "tts_success": 40,
+  "preservation_rate": 0.6974063400576369
+ },
+ "normalized": {
+  "n": 40,
+  "mean_canonical_wer": 0.30752546907179223,
+  "critical_tokens": 347,
+  "critical_preserved": 256,
+  "tts_success": 40,
+  "preservation_rate": 0.7377521613832853
+ },
+ "by_kind_mean_cwer": {
+  "invoice": {
+   "original": 0.161,
+   "normalized": 0.113
+  },
+  "prescription": {
+   "original": 0.271,
+   "normalized": 0.331
+  },
+  "booking": {
+   "original": 0.262,
+   "normalized": 0.206
+  },
+  "names": {
+   "original": 0.524,
+   "normalized": 0.524
+  },
+  "paper": {
+   "original": 0.539,
+   "normalized": 0.533
+  },
+  "code": {
+   "original": 0.728,
+   "normalized": 0.642
+  },
+  "docs": {
+   "original": 0.583,
+   "normalized": 0.571
+  },
+  "abbreviations": {
+   "original": 0.27,
+   "normalized": 0.32
+  },
+  "numbers": {
+   "original": 0.399,
+   "normalized": 0.219
+  },
+  "long-form": {
+   "original": 0.031,
+   "normalized": 0.04
+  },
+  "mixed": {
+   "original": 0.312,
+   "normalized": 0.354
+  },
+  "conversation": {
+   "original": 0.139,
+   "normalized": 0.136
+  }
+ }
+}
+estimated credits: 18219.0

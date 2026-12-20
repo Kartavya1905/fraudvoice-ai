@@ -1,0 +1,88 @@
+{
+ "total_s": 118.18,
+ "events": {
+  "n01_intro": [
+   0.8,
+   15.040000000000001
+  ],
+  "n02_pipeline": [
+   15.540000000000001,
+   35.300000000000004
+  ],
+  "n03_call": [
+   35.900000000000006,
+   40.300000000000004
+  ],
+  "call": [
+   40.7,
+   51.1
+  ],
+  "n04_verdict": [
+   51.800000000000004,
+   68.52000000000001
+  ],
+  "n05_guidance": [
+   69.12,
+   72.80000000000001
+  ],
+  "warn": [
+   73.20000000000002,
+   90.24000000000001
+  ],
+  "n08_blind": [
+   90.94000000000001,
+   110.86000000000001
+  ],
+  "n10_close": [
+   111.66000000000001,
+   115.98000000000002
+  ]
+ },
+ "visuals": [
+  [
+   "C:\\Users\\karta\\Downloads\\Claude Work\\fraudvoice\\video\\frames\\00_title.png",
+   0.0,
+   5.0
+  ],
+  [
+   "C:\\Users\\karta\\Downloads\\Claude Work\\fraudvoice\\video\\frames\\01.png",
+   5.0,
+   21.54
+  ],
+  [
+   "C:\\Users\\karta\\Downloads\\Claude Work\\fraudvoice\\video\\frames\\01b.png",
+   21.54,
+   35.60000000000001
+  ],
+  [
+   "C:\\Users\\karta\\Downloads\\Claude Work\\fraudvoice\\video\\frames\\02.png",
+   35.60000000000001,
+   51.50000000000001
+  ],
+  [
+   "scroll",
+   51.50000000000001,
+   68.82000000000001
+  ],
+  [
+   "C:\\Users\\karta\\Downloads\\Claude Work\\fraudvoice\\video\\frames\\04.png",
+   68.82000000000001,
+   90.64000000000001
+  ],
+  [
+   "C:\\Users\\karta\\Downloads\\Claude Work\\fraudvoice\\video\\frames\\07.png",
+   90.64000000000001,
+   99.94000000000001
+  ],
+  [
+   "C:\\Users\\karta\\Downloads\\Claude Work\\fraudvoice\\video\\frames\\08.png",
+   99.94000000000001,
+   111.26
+  ],
+  [
+   "C:\\Users\\karta\\Downloads\\Claude Work\\fraudvoice\\video\\frames\\99_close.png",
+   111.26,
+   118.18
+  ]
+ ]
+}

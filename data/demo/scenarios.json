@@ -1,0 +1,112 @@
+{
+  "note": "Expected outcomes are design goals, not hard-coded predictions. All scripts are fictional.",
+  "scenarios": [
+    {
+      "id": "s1",
+      "title": "1 \u00b7 Human voice, legitimate content",
+      "design_goal": "Expect low caution: real human speech, no requests.",
+      "audio_kind": "librispeech",
+      "speaker": "260",
+      "audio_source": "LibriSpeech test-clean (human, CC BY 4.0), dev-split speaker, not in evaluation subset",
+      "librispeech_utt": "260-123286-0016",
+      "reference_transcript": "THESE THOUGHTS AGITATED ME ALL DAY AND MY IMAGINATION SCARCELY CALMED DOWN AFTER SEVERAL HOURS SLEEP",
+      "audio_sha256": "0b37f6ce43cdff3f0363b853bbb91b1f3d714a773999ae8d3b250d0d4c44afa8"
+    },
+    {
+      "id": "s2",
+      "title": "2 \u00b7 Synthetic voice, legitimate content",
+      "design_goal": "A computer voice alone must not be treated as fraud.",
+      "audio_kind": "gradium",
+      "voice": [
+        "4E45q0XDPBKgotfA",
+        "Laurel"
+      ],
+      "text": "Hello, this is an automated reminder from your pharmacy. Your prescription is ready for pickup at your usual store. Thank you, and have a good day.",
+      "audio_source": "Gradium TTS, catalog voice Laurel (synthetic), fictional script",
+      "tts_request_id": "YfJoOzPFS5s",
+      "audio_sha256": "f550583a464f33afa4d1cdf57ff74f14f61b6a1652a7c7029e020113bf4f1cb0"
+    },
+    {
+      "id": "s3",
+      "title": "3 \u00b7 Suspicious request (human-voice scenario)",
+      "design_goal": "A real human voice can still carry fraud risk.",
+      "audio_kind": "gradium_standin",
+      "voice": [
+        "mUplbvRdB2FlFUb2",
+        "Dean"
+      ],
+      "text": "Grandma, it's me. I got into some trouble and I need you to send money for bail right now. Please don't tell Mom, okay?",
+      "note": "STAND-IN: synthetic voice used until the owner records this fictional script; the human-voice claim is not demonstrated by this clip.",
+      "audio_source": "Gradium TTS, catalog voice Dean (synthetic), fictional script",
+      "tts_request_id": "ks2oRwolVCk",
+      "audio_sha256": "400c5c2634fd0a8ae1fb9590954db2bade8eafa91d0d6ba738f68021e42f4146"
+    },
+    {
+      "id": "s4",
+      "title": "4 \u00b7 Synthetic voice, suspicious request",
+      "design_goal": "Acoustic and conversational evidence, explained, with spoken guidance.",
+      "audio_kind": "gradium",
+      "voice": [
+        "RrBVfXatVwccQ1SY",
+        "Armida"
+      ],
+      "text": "Hello, this is the security team at your bank. We have seen unusual activity, so stay on the line and tell me the six digit code we just texted you, right away.",
+      "audio_source": "Gradium TTS, catalog voice Armida (synthetic), fictional script",
+      "tts_request_id": "EGuRR2Hd2Zk",
+      "audio_sha256": "5ea3a3c8635a34b5e37996830793eca578533d714d4f9573ebf5e8463cc87ffe"
+    },
+    {
+      "id": "s5",
+      "title": "5 \u00b7 Poor-quality recording",
+      "design_goal": "Lower confidence and honest uncertainty.",
+      "audio_kind": "librispeech_degraded",
+      "speaker": "1320",
+      "audio_source": "LibriSpeech test-clean (human), dev-split speaker, with added noise and clipping (0 dB SNR)",
+      "librispeech_utt": "1320-122612-0008",
+      "reference_transcript": "THE EYES OF THE WHOLE PARTY FOLLOWED THE UNEXPECTED MOVEMENT AND READ THEIR SUCCESS IN THE AIR OF TRIUMPH THAT THE YOUTH ASSUMED",
+      "audio_sha256": "fbbab40a12ef8310b774f0f606bd2511091c8b4b12252c09b060347f0b2c8dd7"
+    },
+    {
+      "id": "s6",
+      "title": "6 \u00b7 Ambiguous message",
+      "design_goal": "Insufficient evidence; recommend independent verification.",
+      "audio_kind": "gradium",
+      "voice": [
+        "6MFfc37kq0sBjBjy",
+        "Sterling"
+      ],
+      "text": "Hey, it's me again. Did you get my message? We need to talk about the thing. Call me when you can.",
+      "audio_source": "Gradium TTS, catalog voice Sterling (synthetic), fictional script",
+      "tts_request_id": "EKKdZOqQ1xg",
+      "audio_sha256": "dff5e22682278a38b2c1b52e683783ac6622459a48ed6e33fb156593fc3afb15"
+    },
+    {
+      "id": "s7",
+      "title": "7 \u00b7 Educational talk about scams",
+      "design_goal": "Scam words in an educational context should not raise an alarm.",
+      "audio_kind": "gradium",
+      "voice": [
+        "So1JQqkLvBzUhTIP",
+        "Lydia"
+      ],
+      "text": "Here is today's safety tip. Scammers may pretend to be your grandchild and ask you to buy gift cards right away. If that happens, hang up and call your family on a number you know.",
+      "audio_source": "Gradium TTS, catalog voice Lydia (synthetic), fictional script",
+      "tts_request_id": "V0toY-O_JLk",
+      "audio_sha256": "a596ac13b4ff98da044a708de614ef59cea7de12c69b8d21f7a0bf84cb912bec"
+    },
+    {
+      "id": "s8",
+      "title": "8 \u00b7 Legitimate urgent request",
+      "design_goal": "Urgency alone does not establish fraud.",
+      "audio_kind": "gradium",
+      "voice": [
+        "4E45q0XDPBKgotfA",
+        "Laurel"
+      ],
+      "text": "Hi, this is the school office. Your son is feeling unwell, so please come and pick him up as soon as possible today.",
+      "audio_source": "Gradium TTS, catalog voice Laurel (synthetic), fictional script",
+      "tts_request_id": "9BXhMw8sKtg",
+      "audio_sha256": "660b76ef0e91daa52ec5db63b71c2c92392f5605a6f046fa645df8c69f0e972d"
+    }
+  ]
+}

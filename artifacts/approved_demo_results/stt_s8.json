@@ -1,0 +1,133 @@
+{
+  "kind": "stt",
+  "created_utc": "2026-12-19T22:17:04+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "status": "AVAILABLE",
+  "transcript": "Hi, this is the school office. Your son is feeling unwell, so please come and pick him up as soon as possible today.",
+  "segments": [
+    {
+      "text": "Hi,",
+      "start_s": 0.0,
+      "end_s": 0.0
+    },
+    {
+      "text": "this",
+      "start_s": 0.32,
+      "end_s": 0.32
+    },
+    {
+      "text": "is",
+      "start_s": 0.8,
+      "end_s": 0.8
+    },
+    {
+      "text": "the",
+      "start_s": 0.96,
+      "end_s": 0.96
+    },
+    {
+      "text": "school",
+      "start_s": 1.12,
+      "end_s": 1.12
+    },
+    {
+      "text": "office.",
+      "start_s": 1.36,
+      "end_s": 1.36
+    },
+    {
+      "text": "Your",
+      "start_s": 1.84,
+      "end_s": 1.84
+    },
+    {
+      "text": "son",
+      "start_s": 2.4,
+      "end_s": 2.4
+    },
+    {
+      "text": "is",
+      "start_s": 2.64,
+      "end_s": 2.64
+    },
+    {
+      "text": "feeling",
+      "start_s": 2.8,
+      "end_s": 2.8
+    },
+    {
+      "text": "unwell,",
+      "start_s": 3.12,
+      "end_s": 3.12
+    },
+    {
+      "text": "so",
+      "start_s": 3.68,
+      "end_s": 3.68
+    },
+    {
+      "text": "please",
+      "start_s": 4.0,
+      "end_s": 4.0
+    },
+    {
+      "text": "come",
+      "start_s": 4.48,
+      "end_s": 4.48
+    },
+    {
+      "text": "and",
+      "start_s": 4.72,
+      "end_s": 4.72
+    },
+    {
+      "text": "pick",
+      "start_s": 4.88,
+      "end_s": 4.88
+    },
+    {
+      "text": "him",
+      "start_s": 5.04,
+      "end_s": 5.04
+    },
+    {
+      "text": "up",
+      "start_s": 5.2,
+      "end_s": 5.2
+    },
+    {
+      "text": "as",
+      "start_s": 5.36,
+      "end_s": 5.36
+    },
+    {
+      "text": "soon",
+      "start_s": 5.52,
+      "end_s": 5.52
+    },
+    {
+      "text": "as",
+      "start_s": 5.68,
+      "end_s": 5.68
+    },
+    {
+      "text": "possible",
+      "start_s": 5.84,
+      "end_s": 5.84
+    },
+    {
+      "text": "today.",
+      "start_s": 6.24,
+      "end_s": 6.24
+    }
+  ],
+  "provider": "gradium",
+  "origin": "LIVE",
+  "request_id": "F2GHungqzjM",
+  "language": "en",
+  "latency_ms": 2012.0,
+  "estimated_credits": 15.0,
+  "limitations": [],
+  "error_code": "NONE"
+}

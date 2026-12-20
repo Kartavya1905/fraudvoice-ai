@@ -1,0 +1,19 @@
+{
+  "kind": "tts",
+  "created_utc": "2026-12-19T22:14:26+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "sanitized_text": "Warning. This message shows signs of a scam: it asks for money, the caller claims to be someone you would trust, and it asks you to keep it secret. Do not send money, gift cards, or any code. Hang up, and call back on a number you already trust.",
+  "normalized_text": "Warning. This message shows signs of a scam: it asks for money, the caller claims to be someone you would trust, and it asks you to keep it secret. Do not send money, gift cards, or any code. Hang up, and call back on a number you already trust.",
+  "generation_status": "AVAILABLE",
+  "origin": "LIVE",
+  "voice_id": "3ZFJotntJMBwFIHQ",
+  "audio_ref": null,
+  "sample_rate": 48000,
+  "verification_status": "VERIFIED",
+  "request_id": "7eq9DUpvpGA",
+  "latency_ms": 3954.4,
+  "estimated_credits": 278.0,
+  "error_code": "NONE",
+  "wav_sha256": "da9b07961de9da96754ffafa0c4374c6c0dd5a365422bd57f3f4324a2c4a2383"
+}

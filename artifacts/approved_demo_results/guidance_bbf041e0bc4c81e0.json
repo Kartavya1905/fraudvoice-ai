@@ -1,0 +1,19 @@
+{
+  "kind": "tts",
+  "created_utc": "2026-12-19T22:16:51+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "sanitized_text": "No strong warning signs were found in this message.",
+  "normalized_text": "No strong warning signs were found in this message.",
+  "generation_status": "AVAILABLE",
+  "origin": "LIVE",
+  "voice_id": "3ZFJotntJMBwFIHQ",
+  "audio_ref": null,
+  "sample_rate": 48000,
+  "verification_status": "VERIFIED",
+  "request_id": "85FmVAgAIto",
+  "latency_ms": 885.1,
+  "estimated_credits": 58.0,
+  "error_code": "NONE",
+  "wav_sha256": "816f7a90735323826e03e40893cd962366d7fe5e07af06515003abbc84377a1f"
+}

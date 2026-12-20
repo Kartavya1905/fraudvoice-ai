@@ -1,0 +1,19 @@
+{
+  "kind": "tts",
+  "created_utc": "2026-12-19T22:24:16+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "sanitized_text": "There is not enough clear information to judge this message. It may be too short, unclear, or vague about who is calling and why. If it asks you to do anything, check first using a number you already trust.",
+  "normalized_text": "There is not enough clear information to judge this message. It may be too short, unclear, or vague about who is calling and why. If it asks you to do anything, check first using a number you already trust.",
+  "generation_status": "AVAILABLE",
+  "origin": "LIVE",
+  "voice_id": "3ZFJotntJMBwFIHQ",
+  "audio_ref": null,
+  "sample_rate": 48000,
+  "verification_status": "VERIFIED",
+  "request_id": "WYGc1Ocndxw",
+  "latency_ms": 3315.5,
+  "estimated_credits": 233.0,
+  "error_code": "NONE",
+  "wav_sha256": "6ce7714344b4383c03948d22e1c711488d63bdff0296d9465663d575ec987399"
+}

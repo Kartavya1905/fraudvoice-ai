@@ -1,0 +1,19 @@
+{
+  "kind": "tts",
+  "created_utc": "2026-12-20T11:01:41+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "sanitized_text": "No strong warning signs were found in this message. It does not ask for money, codes, or access, and it does not pressure you. The voice may be computer generated, and that alone is not a sign of fraud. As always, if anyone asks for money or codes, check with them using a number you already trust.",
+  "normalized_text": "No strong warning signs were found in this message. It does not ask for money, codes, or access, and it does not pressure you. The voice may be computer generated, and that alone is not a sign of fraud. As always, if anyone asks for money or codes, check with them using a number you already trust.",
+  "generation_status": "AVAILABLE",
+  "origin": "LIVE",
+  "voice_id": "3ZFJotntJMBwFIHQ",
+  "audio_ref": null,
+  "sample_rate": 48000,
+  "verification_status": "VERIFIED",
+  "request_id": "AWLbK3_YKt0",
+  "latency_ms": 4664.6,
+  "estimated_credits": 337.0,
+  "error_code": "NONE",
+  "wav_sha256": "113a5f20fcc793a9b16671e8fade1bf049f48e8fa7be010bb148da866777ddc1"
+}

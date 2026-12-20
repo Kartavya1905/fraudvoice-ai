@@ -1,0 +1,138 @@
+{
+  "kind": "stt",
+  "created_utc": "2026-12-19T22:14:03+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "status": "AVAILABLE",
+  "transcript": "Hello, this is an automated reminder from your pharmacy. Your prescription is ready for pickup at your usual store. thank you, and have a good day.",
+  "segments": [
+    {
+      "text": "Hello,",
+      "start_s": 0.0,
+      "end_s": 0.0
+    },
+    {
+      "text": "this",
+      "start_s": 0.32,
+      "end_s": 0.32
+    },
+    {
+      "text": "is",
+      "start_s": 0.88,
+      "end_s": 0.88
+    },
+    {
+      "text": "an",
+      "start_s": 1.04,
+      "end_s": 1.04
+    },
+    {
+      "text": "automated",
+      "start_s": 1.2,
+      "end_s": 1.2
+    },
+    {
+      "text": "reminder",
+      "start_s": 1.6,
+      "end_s": 1.6
+    },
+    {
+      "text": "from",
+      "start_s": 2.08,
+      "end_s": 2.08
+    },
+    {
+      "text": "your",
+      "start_s": 2.32,
+      "end_s": 2.32
+    },
+    {
+      "text": "pharmacy.",
+      "start_s": 2.48,
+      "end_s": 2.48
+    },
+    {
+      "text": "Your",
+      "start_s": 2.96,
+      "end_s": 2.96
+    },
+    {
+      "text": "prescription is",
+      "start_s": 3.68,
+      "end_s": 3.68
+    },
+    {
+      "text": "ready",
+      "start_s": 4.24,
+      "end_s": 4.24
+    },
+    {
+      "text": "for",
+      "start_s": 4.72,
+      "end_s": 4.72
+    },
+    {
+      "text": "pickup",
+      "start_s": 4.96,
+      "end_s": 4.96
+    },
+    {
+      "text": "at",
+      "start_s": 5.36,
+      "end_s": 5.36
+    },
+    {
+      "text": "your",
+      "start_s": 5.6,
+      "end_s": 5.6
+    },
+    {
+      "text": "usual",
+      "start_s": 5.76,
+      "end_s": 5.76
+    },
+    {
+      "text": "store.",
+      "start_s": 6.08,
+      "end_s": 6.08
+    },
+    {
+      "text": "thank",
+      "start_s": 6.4,
+      "end_s": 6.4
+    },
+    {
+      "text": "you,",
+      "start_s": 7.2,
+      "end_s": 7.2
+    },
+    {
+      "text": "and",
+      "start_s": 7.44,
+      "end_s": 7.44
+    },
+    {
+      "text": "have a",
+      "start_s": 7.68,
+      "end_s": 7.68
+    },
+    {
+      "text": "good",
+      "start_s": 7.92,
+      "end_s": 7.92
+    },
+    {
+      "text": "day.",
+      "start_s": 8.16,
+      "end_s": 8.16
+    }
+  ],
+  "provider": "gradium",
+  "origin": "LIVE",
+  "request_id": "x3LXix6jrV8",
+  "language": "en",
+  "latency_ms": 2439.4,
+  "estimated_credits": 18.0,
+  "limitations": [],
+  "error_code": "NONE"
+}

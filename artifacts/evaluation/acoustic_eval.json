@@ -1,0 +1,74 @@
+{
+  "run_utc": "2026-12-19T21:51:25Z",
+  "detector": "clovaai/aasist AASIST-L sha256:814331d08803",
+  "torch": "2.16.0+cpu",
+  "device": "cpu",
+  "threads": 4,
+  "counts": {
+    "dev_bonafide": 20,
+    "dev_spoof": 20,
+    "test_bonafide": 20,
+    "test_spoof": 20
+  },
+  "dev": {
+    "auc": 0.6325,
+    "eer": 0.35,
+    "eer_threshold": 0.03744107484817505,
+    "median_bonafide": 0.2559513170272112,
+    "median_spoof": -0.17172866500914097
+  },
+  "thresholds": {
+    "detector": "AASIST-L",
+    "weights_sha256": "814331d088032bb4c3fa61cc014789eadeed464209dd094ab3a2dd6ffbdce27a",
+    "fitted_on": "dev split only",
+    "usable": false,
+    "dev_auc": 0.6325,
+    "dev_eer": 0.35,
+    "eer_threshold": 0.0374,
+    "spoof_below": -0.0695,
+    "bonafide_above": 0.1444,
+    "rule": [
+      "  * thresholds are fitted on the dev split only;",
+      "  * the detector counts as usable only if dev ROC-AUC >= 0.70;",
+      "  * uncertain band = dev EER threshold +/- 25 % of |median_bona - median_spoof| (dev);",
+      "  * the test split is scored once with those frozen thresholds."
+    ]
+  },
+  "test": {
+    "auc": 0.4275,
+    "auc_95ci_bootstrap": [
+      0.2474375,
+      0.615
+    ],
+    "oracle_eer_diagnostic": 0.55,
+    "median_bonafide": -0.330286480486393,
+    "median_spoof": -0.01566205732524395,
+    "binary_at_dev_threshold_positive_is_synthetic": {
+      "n": 40,
+      "tp": 10,
+      "tn": 9,
+      "fp": 11,
+      "fn": 10,
+      "accuracy": 0.475,
+      "precision": 0.47619047619047616,
+      "recall": 0.5,
+      "f1": 0.4878048780487805,
+      "fpr": 0.55,
+      "fnr": 0.5
+    },
+    "three_way_at_dev_band": {
+      "bonafide": {
+        "UNCERTAIN": 20
+      },
+      "spoof": {
+        "UNCERTAIN": 20
+      }
+    }
+  },
+  "latency": {
+    "clips": 80,
+    "windows": 284,
+    "total_s": 78.54,
+    "mean_ms_per_window": 276.6
+  }
+}

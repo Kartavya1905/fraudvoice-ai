@@ -1,0 +1,89 @@
+{
+  "split": "test",
+  "note": "Aggregates only. AUC: human positive, same as acoustic_eval.json; 0.5 = chance.",
+  "conditions": {
+    "clean": {
+      "n": 40,
+      "scored": 40,
+      "quality": {
+        "GOOD": 39,
+        "FAIR": 1
+      },
+      "authenticity": {
+        "UNCERTAIN": 40
+      },
+      "auc_bonafide_positive": 0.4275,
+      "mean_score_human": -0.2272,
+      "mean_score_gradium": 0.1469
+    },
+    "noise_20db": {
+      "n": 40,
+      "scored": 40,
+      "quality": {
+        "GOOD": 38,
+        "FAIR": 2
+      },
+      "authenticity": {
+        "UNCERTAIN": 40
+      },
+      "auc_bonafide_positive": 0.215,
+      "mean_score_human": -0.7479,
+      "mean_score_gradium": 0.5516
+    },
+    "noise_10db": {
+      "n": 40,
+      "scored": 40,
+      "quality": {
+        "FAIR": 40
+      },
+      "authenticity": {
+        "UNCERTAIN": 40
+      },
+      "auc_bonafide_positive": 0.2875,
+      "mean_score_human": -2.2735,
+      "mean_score_gradium": -1.8462
+    },
+    "noise_0db": {
+      "n": 40,
+      "scored": 40,
+      "quality": {
+        "POOR": 40
+      },
+      "authenticity": {
+        "UNCERTAIN": 40
+      },
+      "auc_bonafide_positive": 0.3,
+      "mean_score_human": -3.5112,
+      "mean_score_gradium": -3.3135
+    },
+    "telephone_mulaw": {
+      "n": 40,
+      "scored": 40,
+      "quality": {
+        "GOOD": 39,
+        "FAIR": 1
+      },
+      "authenticity": {
+        "UNCERTAIN": 40
+      },
+      "auc_bonafide_positive": 0.5425,
+      "mean_score_human": -1.2415,
+      "mean_score_gradium": -1.4061
+    },
+    "short_2s": {
+      "n": 40,
+      "scored": 40,
+      "quality": {
+        "FAIR": 9,
+        "GOOD": 27,
+        "POOR": 4
+      },
+      "authenticity": {
+        "UNCERTAIN": 40
+      },
+      "auc_bonafide_positive": 0.5075,
+      "mean_score_human": -0.9352,
+      "mean_score_gradium": -1.3796
+    }
+  }
+}

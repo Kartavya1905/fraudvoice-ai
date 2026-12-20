@@ -1,0 +1,118 @@
+{
+  "kind": "stt",
+  "created_utc": "2026-12-19T22:14:48+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "status": "AVAILABLE",
+  "transcript": "Grandma, it's me. I got into some trouble, and I need you to send money for bail right now. Please don't tell Mom, okay?",
+  "segments": [
+    {
+      "text": "Grandma,",
+      "start_s": 0.0,
+      "end_s": 0.0
+    },
+    {
+      "text": "it's me.",
+      "start_s": 0.4,
+      "end_s": 0.4
+    },
+    {
+      "text": "I",
+      "start_s": 0.96,
+      "end_s": 0.96
+    },
+    {
+      "text": "got",
+      "start_s": 1.84,
+      "end_s": 1.84
+    },
+    {
+      "text": "into",
+      "start_s": 2.0,
+      "end_s": 2.0
+    },
+    {
+      "text": "some",
+      "start_s": 2.16,
+      "end_s": 2.16
+    },
+    {
+      "text": "trouble, and I",
+      "start_s": 2.4,
+      "end_s": 2.4
+    },
+    {
+      "text": "need you",
+      "start_s": 2.8,
+      "end_s": 2.8
+    },
+    {
+      "text": "to",
+      "start_s": 3.44,
+      "end_s": 3.44
+    },
+    {
+      "text": "send",
+      "start_s": 3.68,
+      "end_s": 3.68
+    },
+    {
+      "text": "money",
+      "start_s": 4.0,
+      "end_s": 4.0
+    },
+    {
+      "text": "for",
+      "start_s": 4.24,
+      "end_s": 4.24
+    },
+    {
+      "text": "bail",
+      "start_s": 4.4,
+      "end_s": 4.4
+    },
+    {
+      "text": "right",
+      "start_s": 4.72,
+      "end_s": 4.72
+    },
+    {
+      "text": "now.",
+      "start_s": 5.12,
+      "end_s": 5.12
+    },
+    {
+      "text": "Please",
+      "start_s": 5.36,
+      "end_s": 5.36
+    },
+    {
+      "text": "don't",
+      "start_s": 6.16,
+      "end_s": 6.16
+    },
+    {
+      "text": "tell",
+      "start_s": 6.4,
+      "end_s": 6.4
+    },
+    {
+      "text": "Mom,",
+      "start_s": 6.72,
+      "end_s": 6.72
+    },
+    {
+      "text": "okay?",
+      "start_s": 6.88,
+      "end_s": 6.88
+    }
+  ],
+  "provider": "gradium",
+  "origin": "LIVE",
+  "request_id": "Uqv-9MCshqM",
+  "language": "en",
+  "latency_ms": 2210.6,
+  "estimated_credits": 16.0,
+  "limitations": [],
+  "error_code": "NONE"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "tts",
+  "created_utc": "2026-12-19T22:14:45+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "sanitized_text": "FraudVoice found several warning signs: it asks for money, the caller claims to be someone you would trust, and it asks you to keep it secret. The voice itself could not be confirmed as human or computer generated. Please do not send money, gift cards, or any code, and do not share personal details. Hang up, and call the person or organisation back on a number you already trust, such as one saved in your contacts or printed on your card. If you are unsure, talk to someone you trust before doing anything.",
+  "normalized_text": "FraudVoice found several warning signs: it asks for money, the caller claims to be someone you would trust, and it asks you to keep it secret. The voice itself could not be confirmed as human or computer generated. Please do not send money, gift cards, or any code, and do not share personal details. Hang up, and call the person or organisation back on a number you already trust, such as one saved in your contacts or printed on your card. If you are unsure, talk to someone you trust before doing anything.",
+  "generation_status": "AVAILABLE",
+  "origin": "LIVE",
+  "voice_id": "3ZFJotntJMBwFIHQ",
+  "audio_ref": null,
+  "sample_rate": 48000,
+  "verification_status": "VERIFIED",
+  "request_id": "pQrbWR08mZE",
+  "latency_ms": 7429.0,
+  "estimated_credits": 571.0,
+  "error_code": "NONE",
+  "wav_sha256": "5aa7fb56a824edcabbd359e02a14a59ef30e8de325390db906a15951da9baddb"
+}

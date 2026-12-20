@@ -1,0 +1,148 @@
+{
+  "n_clips": 34,
+  "errors": [],
+  "decisions_by_content": {
+    "ambiguous/en": {
+      "INSUFFICIENT_EVIDENCE": 4
+    },
+    "benign_narrative/en": {
+      "LOW_RISK": 8
+    },
+    "benign_urgent/en": {
+      "LOW_RISK": 4
+    },
+    "educational/en": {
+      "LOW_RISK": 4
+    },
+    "legitimate/en": {
+      "LOW_RISK": 4
+    },
+    "legitimate/fr": {
+      "LOW_RISK": 1
+    },
+    "scam/en": {
+      "HIGH_RISK": 7,
+      "CAUTION": 1
+    },
+    "scam/es": {
+      "LOW_RISK": 1
+    }
+  },
+  "english_scam_calls": {
+    "n": 8,
+    "flagged_high_risk": 7,
+    "flagged_high_or_caution": 8
+  },
+  "english_non_scam_calls": {
+    "n": 20,
+    "false_high_risk": 0,
+    "caution": 0,
+    "low_risk": 20,
+    "insufficient": 0
+  },
+  "english_ambiguous_calls": {
+    "n": 4,
+    "decisions": {
+      "INSUFFICIENT_EVIDENCE": 4
+    }
+  },
+  "scam_decisions_by_engine": {
+    "human_librispeech": {},
+    "windows_sapi": {
+      "HIGH_RISK": 3,
+      "CAUTION": 1
+    },
+    "gradium": {
+      "HIGH_RISK": 4
+    }
+  },
+  "detector_by_engine": {
+    "human_librispeech": {
+      "LIKELY_BONAFIDE": 7,
+      "UNCERTAIN": 1
+    },
+    "windows_sapi": {
+      "UNCERTAIN": 10,
+      "LIKELY_SYNTHETIC": 1,
+      "LIKELY_BONAFIDE": 1
+    },
+    "gradium": {
+      "LIKELY_SYNTHETIC": 11,
+      "UNCERTAIN": 3
+    }
+  },
+  "detector_auc_gradium_vs_human": 0.9911,
+  "detector_auc_windows_sapi_vs_human": 0.9062,
+  "stt_wer_gradium_en": {
+    "n": 12,
+    "mean": 0.018,
+    "max": 0.094
+  },
+  "stt_wer_windows_sapi_en": {
+    "n": 12,
+    "mean": 0.011,
+    "max": 0.094
+  },
+  "stt_wer_human_librispeech_en": {
+    "n": 1,
+    "mean": 0.0,
+    "max": 0.0
+  },
+  "gradium_key_phrases": {
+    "found": 19,
+    "total": 22
+  },
+  "audio_checks": {
+    "quality": {
+      "GOOD": 33,
+      "FAIR": 1
+    },
+    "max_clipping_ratio": 0.00116,
+    "max_silence_ratio": 0.474,
+    "regeneration_candidates": []
+  },
+  "latency_ms_median": {
+    "total": 4824.8,
+    "stt": 4785.7,
+    "detector": 19.8
+  },
+  "credits_this_run": {},
+  "transcripts": "saved live Gradium STT from run 1 (14:25 UTC), replayed",
+  "guidance": [
+    {
+      "id": "47e210ba0cab",
+      "origin": "CACHED",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "5b8afc29acf1",
+      "origin": "CACHED",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "84ed4ac96857",
+      "origin": "CACHED",
+      "verification": "VERIFIED (live run 1, round-trip STT)"
+    },
+    {
+      "id": "7032bca613d3",
+      "origin": "CACHED",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "787b6019520d",
+      "origin": "CACHED",
+      "verification": "VERIFIED (live run 1, round-trip STT)"
+    },
+    {
+      "id": "57146a71bde0",
+      "origin": "CACHED",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "",
+      "origin": "WRITTEN_ONLY",
+      "verification": "not spoken: approved credit cap reached"
+    }
+  ]
+}

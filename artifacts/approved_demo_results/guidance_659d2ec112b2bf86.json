@@ -1,0 +1,19 @@
+{
+  "kind": "tts",
+  "created_utc": "2026-12-19T22:17:01+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "sanitized_text": "No strong warning signs were found in this message. It does not ask for money, codes, or access, and it does not pressure you. As always, if anyone asks for money or codes, check with them using a number you already trust.",
+  "normalized_text": "No strong warning signs were found in this message. It does not ask for money, codes, or access, and it does not pressure you. As always, if anyone asks for money or codes, check with them using a number you already trust.",
+  "generation_status": "AVAILABLE",
+  "origin": "LIVE",
+  "voice_id": "3ZFJotntJMBwFIHQ",
+  "audio_ref": null,
+  "sample_rate": 48000,
+  "verification_status": "VERIFIED",
+  "request_id": "Whgojn-Al20",
+  "latency_ms": 3360.3,
+  "estimated_credits": 250.0,
+  "error_code": "NONE",
+  "wav_sha256": "fda1ebd1226f8be8acea738dcf1eb566b1354343a3bafa169ff9cb58ffc9838f"
+}

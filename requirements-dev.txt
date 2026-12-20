@@ -1,0 +1,8 @@
+-r requirements.txt
+pytest==9.2.0
+pytest-asyncio==1.5.0
+nbformat==5.11.1
+ipython==9.19.1
+soundfile==0.14.0    # dataset preparation only (FLAC decode)
+ipykernel==7.4.0
+nbclient==0.10.4

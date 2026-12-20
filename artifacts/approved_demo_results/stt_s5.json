@@ -1,0 +1,118 @@
+{
+  "kind": "stt",
+  "created_utc": "2026-12-19T22:23:49+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "status": "AVAILABLE",
+  "transcript": "The eyes of the whole party followed the unexpected movement, and read their success in the air of triumph with the youth assumed.",
+  "segments": [
+    {
+      "text": "The",
+      "start_s": 0.0,
+      "end_s": 0.0
+    },
+    {
+      "text": "eyes of",
+      "start_s": 0.48,
+      "end_s": 0.48
+    },
+    {
+      "text": "the",
+      "start_s": 0.96,
+      "end_s": 0.96
+    },
+    {
+      "text": "whole",
+      "start_s": 1.2,
+      "end_s": 1.2
+    },
+    {
+      "text": "party",
+      "start_s": 1.44,
+      "end_s": 1.44
+    },
+    {
+      "text": "followed",
+      "start_s": 1.76,
+      "end_s": 1.76
+    },
+    {
+      "text": "the",
+      "start_s": 2.24,
+      "end_s": 2.24
+    },
+    {
+      "text": "unexpected",
+      "start_s": 2.48,
+      "end_s": 2.48
+    },
+    {
+      "text": "movement,",
+      "start_s": 3.04,
+      "end_s": 3.04
+    },
+    {
+      "text": "and",
+      "start_s": 3.52,
+      "end_s": 3.52
+    },
+    {
+      "text": "read",
+      "start_s": 3.92,
+      "end_s": 3.92
+    },
+    {
+      "text": "their",
+      "start_s": 4.16,
+      "end_s": 4.16
+    },
+    {
+      "text": "success",
+      "start_s": 4.32,
+      "end_s": 4.32
+    },
+    {
+      "text": "in",
+      "start_s": 4.88,
+      "end_s": 4.88
+    },
+    {
+      "text": "the",
+      "start_s": 5.12,
+      "end_s": 5.12
+    },
+    {
+      "text": "air",
+      "start_s": 5.28,
+      "end_s": 5.28
+    },
+    {
+      "text": "of",
+      "start_s": 5.52,
+      "end_s": 5.52
+    },
+    {
+      "text": "triumph with the",
+      "start_s": 5.76,
+      "end_s": 5.76
+    },
+    {
+      "text": "youth",
+      "start_s": 6.32,
+      "end_s": 6.32
+    },
+    {
+      "text": "assumed.",
+      "start_s": 6.88,
+      "end_s": 6.88
+    }
+  ],
+  "provider": "gradium",
+  "origin": "LIVE",
+  "request_id": "0avLID4rRwg",
+  "language": "en",
+  "latency_ms": 2873.4,
+  "estimated_credits": 16.0,
+  "limitations": [],
+  "error_code": "NONE"
+}

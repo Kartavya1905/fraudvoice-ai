@@ -1,0 +1,286 @@
+{
+  "scenario": "s5",
+  "run_utc": "2026-12-19T22:23:28+00:00",
+  "origin": "LIVE",
+  "modes": {
+    "short": {
+      "guidance_text": "There is not enough clear information to judge this message. If it asks you to do anything, check first using a number you already trust.",
+      "guidance": {
+        "sanitized_text": "There is not enough clear information to judge this message. If it asks you to do anything, check first using a number you already trust.",
+        "normalized_text": "There is not enough clear information to judge this message. If it asks you to do anything, check first using a number you already trust.",
+        "generation_status": "AVAILABLE",
+        "origin": "LIVE",
+        "voice_id": "3ZFJotntJMBwFIHQ",
+        "audio_ref": null,
+        "sample_rate": 48000,
+        "verification_status": "VERIFIED",
+        "request_id": "5er4b4i3M6U",
+        "latency_ms": 2155.3,
+        "estimated_credits": 154.0,
+        "error_code": "NONE"
+      },
+      "checks": [
+        {
+          "phrase": "not enough clear information",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "a number you already trust",
+          "found": true,
+          "coverage": 1.0
+        }
+      ],
+      "written_fallback": false
+    },
+    "detailed": {
+      "guidance_text": "There is not enough clear information to judge this message. It may be too short, unclear, or vague about who is calling and why. If it asks you to do anything, check first using a number you already trust.",
+      "guidance": {
+        "sanitized_text": "There is not enough clear information to judge this message. It may be too short, unclear, or vague about who is calling and why. If it asks you to do anything, check first using a number you already trust.",
+        "normalized_text": "There is not enough clear information to judge this message. It may be too short, unclear, or vague about who is calling and why. If it asks you to do anything, check first using a number you already trust.",
+        "generation_status": "AVAILABLE",
+        "origin": "LIVE",
+        "voice_id": "3ZFJotntJMBwFIHQ",
+        "audio_ref": null,
+        "sample_rate": 48000,
+        "verification_status": "VERIFIED",
+        "request_id": "8le7l8cN-zI",
+        "latency_ms": 3428.3,
+        "estimated_credits": 233.0,
+        "error_code": "NONE"
+      },
+      "checks": [
+        {
+          "phrase": "not enough clear information",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "a number you already trust",
+          "found": true,
+          "coverage": 1.0
+        }
+      ],
+      "written_fallback": false
+    },
+    "simple": {
+      "guidance_text": "There is not enough clear information to judge this. Check first using a number you already trust.",
+      "guidance": {
+        "sanitized_text": "There is not enough clear information to judge this. Check first using a number you already trust.",
+        "normalized_text": "There is not enough clear information to judge this. Check first using a number you already trust.",
+        "generation_status": "AVAILABLE",
+        "origin": "LIVE",
+        "voice_id": "3ZFJotntJMBwFIHQ",
+        "audio_ref": null,
+        "sample_rate": 48000,
+        "verification_status": "VERIFIED",
+        "request_id": "BL7VSbPFDGs",
+        "latency_ms": 1660.3,
+        "estimated_credits": 111.0,
+        "error_code": "NONE"
+      },
+      "checks": [
+        {
+          "phrase": "not enough clear information",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "a number you already trust",
+          "found": true,
+          "coverage": 1.0
+        }
+      ],
+      "written_fallback": false
+    }
+  },
+  "transcript": {
+    "status": "AVAILABLE",
+    "transcript": "The eyes of the whole party followed the unexpected movement, and read their success in the air of triumph with the youth assumed.",
+    "segments": [
+      {
+        "text": "The",
+        "start_s": 0.0,
+        "end_s": 0.0
+      },
+      {
+        "text": "eyes of",
+        "start_s": 0.48,
+        "end_s": 0.48
+      },
+      {
+        "text": "the",
+        "start_s": 0.96,
+        "end_s": 0.96
+      },
+      {
+        "text": "whole",
+        "start_s": 1.2,
+        "end_s": 1.2
+      },
+      {
+        "text": "party",
+        "start_s": 1.44,
+        "end_s": 1.44
+      },
+      {
+        "text": "followed",
+        "start_s": 1.76,
+        "end_s": 1.76
+      },
+      {
+        "text": "the",
+        "start_s": 2.24,
+        "end_s": 2.24
+      },
+      {
+        "text": "unexpected",
+        "start_s": 2.48,
+        "end_s": 2.48
+      },
+      {
+        "text": "movement,",
+        "start_s": 3.04,
+        "end_s": 3.04
+      },
+      {
+        "text": "and",
+        "start_s": 3.52,
+        "end_s": 3.52
+      },
+      {
+        "text": "read",
+        "start_s": 3.92,
+        "end_s": 3.92
+      },
+      {
+        "text": "their",
+        "start_s": 4.16,
+        "end_s": 4.16
+      },
+      {
+        "text": "success",
+        "start_s": 4.32,
+        "end_s": 4.32
+      },
+      {
+        "text": "in",
+        "start_s": 4.88,
+        "end_s": 4.88
+      },
+      {
+        "text": "the",
+        "start_s": 5.12,
+        "end_s": 5.12
+      },
+      {
+        "text": "air",
+        "start_s": 5.28,
+        "end_s": 5.28
+      },
+      {
+        "text": "of",
+        "start_s": 5.52,
+        "end_s": 5.52
+      },
+      {
+        "text": "triumph with the",
+        "start_s": 5.76,
+        "end_s": 5.76
+      },
+      {
+        "text": "youth",
+        "start_s": 6.32,
+        "end_s": 6.32
+      },
+      {
+        "text": "assumed.",
+        "start_s": 6.88,
+        "end_s": 6.88
+      }
+    ],
+    "provider": "gradium",
+    "origin": "LIVE",
+    "request_id": "PuYB0sd5pB0",
+    "language": "en",
+    "latency_ms": 2250.6,
+    "estimated_credits": 16.0,
+    "limitations": [],
+    "error_code": "NONE"
+  },
+  "acoustic": {
+    "detector_name": "AASIST-L",
+    "detector_version": "clovaai/aasist AASIST-L sha256:814331d08803",
+    "status": "DEGRADED",
+    "score": -1.722,
+    "score_type": "uncalibrated_bonafide_logit",
+    "classification": "UNCERTAIN",
+    "origin": "LOCAL",
+    "segment_scores": [
+      -1.4873,
+      -2.124,
+      -1.722
+    ],
+    "evidence": [],
+    "quality": "POOR",
+    "limitations": [
+      "Poor audio quality: acoustic result downgraded to UNCERTAIN.",
+      "No reliable dev-split thresholds: authenticity is reported as UNCERTAIN.",
+      "AASIST-L was trained on ASVspoof 2019 LA (2019-era attacks); modern TTS is an unseen generator.",
+      "The score is an uncalibrated logit, not a probability of synthetic speech or of fraud.",
+      "Authenticity says nothing about identity or intent."
+    ],
+    "latency_ms": 784.8
+  },
+  "assessment": {
+    "analysis_id": "483e8a6b2cf7",
+    "authenticity_status": "UNCERTAIN",
+    "semantic_risk": "NONE",
+    "caution_level": "INSUFFICIENT_EVIDENCE",
+    "confidence_status": "LOW",
+    "policy_rule_id": "F6",
+    "evidence_items": [],
+    "available_detectors": [
+      "AASIST-L",
+      "speech_to_text",
+      "semantic"
+    ],
+    "unavailable_detectors": [],
+    "limitations": [
+      "Acoustic authenticity result is degraded or uncertain.",
+      "Poor audio quality limits the analysis.",
+      "Transparent rule-based analysis; novel or indirect wording may be missed.",
+      "Depends on transcription accuracy."
+    ],
+    "recommended_actions": [
+      "There is not enough clear information to judge this message.",
+      "If it asks you to do something, verify independently first."
+    ]
+  },
+  "quality": {
+    "audio_id": "s5",
+    "source_type": "DEMO_LIVE",
+    "duration_seconds": 7.875,
+    "sample_rate": 16000,
+    "channels": 1,
+    "file_size": 252044,
+    "detected_format": "WAV/PCM16",
+    "clipping_ratio": 0.006912698412698413,
+    "silence_ratio": 0.0,
+    "rms_dbfs": -10.17,
+    "speech_seconds": 7.86,
+    "quality_status": "POOR",
+    "quality_notes": [
+      "High background noise relative to speech.",
+      "Some clipping."
+    ]
+  },
+  "semantic_categories": [],
+  "timings_ms": {
+    "ingest": 7.410799968056381,
+    "acoustic": 785.0244999863207,
+    "stt": 2250.8572000078857,
+    "semantic_fusion": 0.6040000007487833,
+    "guidance": 4541.242200008128
+  }
+}

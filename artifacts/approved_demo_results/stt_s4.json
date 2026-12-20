@@ -1,0 +1,168 @@
+{
+  "kind": "stt",
+  "created_utc": "2026-12-19T22:12:43+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "status": "AVAILABLE",
+  "transcript": "Hello, this is the security team at your bank. We have seen unusual activity, so stay on the line and tell me the six-digit code we just texted you right away.",
+  "segments": [
+    {
+      "text": "Hello,",
+      "start_s": 0.0,
+      "end_s": 0.0
+    },
+    {
+      "text": "this",
+      "start_s": 0.32,
+      "end_s": 0.32
+    },
+    {
+      "text": "is",
+      "start_s": 0.96,
+      "end_s": 0.96
+    },
+    {
+      "text": "the",
+      "start_s": 1.12,
+      "end_s": 1.12
+    },
+    {
+      "text": "security",
+      "start_s": 1.28,
+      "end_s": 1.28
+    },
+    {
+      "text": "team",
+      "start_s": 1.76,
+      "end_s": 1.76
+    },
+    {
+      "text": "at",
+      "start_s": 2.0,
+      "end_s": 2.0
+    },
+    {
+      "text": "your",
+      "start_s": 2.16,
+      "end_s": 2.16
+    },
+    {
+      "text": "bank.",
+      "start_s": 2.32,
+      "end_s": 2.32
+    },
+    {
+      "text": "We",
+      "start_s": 2.64,
+      "end_s": 2.64
+    },
+    {
+      "text": "have",
+      "start_s": 3.28,
+      "end_s": 3.28
+    },
+    {
+      "text": "seen",
+      "start_s": 3.44,
+      "end_s": 3.44
+    },
+    {
+      "text": "unusual",
+      "start_s": 3.68,
+      "end_s": 3.68
+    },
+    {
+      "text": "activity,",
+      "start_s": 4.4,
+      "end_s": 4.4
+    },
+    {
+      "text": "so",
+      "start_s": 4.96,
+      "end_s": 4.96
+    },
+    {
+      "text": "stay",
+      "start_s": 5.44,
+      "end_s": 5.44
+    },
+    {
+      "text": "on",
+      "start_s": 5.76,
+      "end_s": 5.76
+    },
+    {
+      "text": "the",
+      "start_s": 5.92,
+      "end_s": 5.92
+    },
+    {
+      "text": "line",
+      "start_s": 6.08,
+      "end_s": 6.08
+    },
+    {
+      "text": "and",
+      "start_s": 6.4,
+      "end_s": 6.4
+    },
+    {
+      "text": "tell",
+      "start_s": 6.56,
+      "end_s": 6.56
+    },
+    {
+      "text": "me",
+      "start_s": 6.8,
+      "end_s": 6.8
+    },
+    {
+      "text": "the",
+      "start_s": 6.96,
+      "end_s": 6.96
+    },
+    {
+      "text": "six-digit",
+      "start_s": 7.12,
+      "end_s": 7.12
+    },
+    {
+      "text": "code",
+      "start_s": 7.76,
+      "end_s": 7.76
+    },
+    {
+      "text": "we",
+      "start_s": 8.16,
+      "end_s": 8.16
+    },
+    {
+      "text": "just",
+      "start_s": 8.32,
+      "end_s": 8.32
+    },
+    {
+      "text": "texted you",
+      "start_s": 8.56,
+      "end_s": 8.56
+    },
+    {
+      "text": "right",
+      "start_s": 8.96,
+      "end_s": 8.96
+    },
+    {
+      "text": "away.",
+      "start_s": 9.6,
+      "end_s": 9.6
+    }
+  ],
+  "provider": "gradium",
+  "origin": "LIVE",
+  "request_id": "codaKg7YNb8",
+  "language": "en",
+  "latency_ms": 2798.4,
+  "estimated_credits": 21.0,
+  "limitations": [],
+  "error_code": "NONE"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "tts",
+  "created_utc": "2026-12-19T22:13:01+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "sanitized_text": "No. FraudVoice cannot confirm who is speaking, and voices can be copied. To be sure, hang up and call the person back on a number you already trust.",
+  "normalized_text": "No. FraudVoice cannot confirm who is speaking, and voices can be copied. To be sure, hang up and call the person back on a number you already trust.",
+  "generation_status": "AVAILABLE",
+  "origin": "LIVE",
+  "voice_id": "3ZFJotntJMBwFIHQ",
+  "audio_ref": null,
+  "sample_rate": 48000,
+  "verification_status": "NOT_RUN",
+  "request_id": "RUKoVnejgLY",
+  "latency_ms": 2427.2,
+  "estimated_credits": 148.0,
+  "error_code": "NONE",
+  "wav_sha256": "429137fa8bce47ae123af5109924dc4d279dc6e44a70d7a4b9aa86af9cb1d0b1"
+}

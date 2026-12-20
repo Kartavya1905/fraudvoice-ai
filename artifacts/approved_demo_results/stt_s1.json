@@ -1,0 +1,93 @@
+{
+  "kind": "stt",
+  "created_utc": "2026-12-19T22:13:32+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "status": "AVAILABLE",
+  "transcript": "These thoughts agitated me all day, and my imagination scarcely calmed down after several hours' sleep.",
+  "segments": [
+    {
+      "text": "These",
+      "start_s": 0.0,
+      "end_s": 0.0
+    },
+    {
+      "text": "thoughts",
+      "start_s": 0.88,
+      "end_s": 0.88
+    },
+    {
+      "text": "agitated me",
+      "start_s": 1.28,
+      "end_s": 1.28
+    },
+    {
+      "text": "all",
+      "start_s": 1.92,
+      "end_s": 1.92
+    },
+    {
+      "text": "day,",
+      "start_s": 2.32,
+      "end_s": 2.32
+    },
+    {
+      "text": "and",
+      "start_s": 2.64,
+      "end_s": 2.64
+    },
+    {
+      "text": "my",
+      "start_s": 2.96,
+      "end_s": 2.96
+    },
+    {
+      "text": "imagination",
+      "start_s": 3.12,
+      "end_s": 3.12
+    },
+    {
+      "text": "scarcely",
+      "start_s": 3.76,
+      "end_s": 3.76
+    },
+    {
+      "text": "calmed",
+      "start_s": 4.4,
+      "end_s": 4.4
+    },
+    {
+      "text": "down",
+      "start_s": 4.72,
+      "end_s": 4.72
+    },
+    {
+      "text": "after",
+      "start_s": 5.04,
+      "end_s": 5.04
+    },
+    {
+      "text": "several",
+      "start_s": 5.36,
+      "end_s": 5.36
+    },
+    {
+      "text": "hours'",
+      "start_s": 5.84,
+      "end_s": 5.84
+    },
+    {
+      "text": "sleep.",
+      "start_s": 6.24,
+      "end_s": 6.24
+    }
+  ],
+  "provider": "gradium",
+  "origin": "LIVE",
+  "request_id": "JkNnUvLmY-E",
+  "language": "en",
+  "latency_ms": 2009.1,
+  "estimated_credits": 14.0,
+  "limitations": [],
+  "error_code": "NONE"
+}

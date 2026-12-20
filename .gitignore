@@ -1,0 +1,23 @@
+# secrets
+.env
+.env.*
+!.env.example
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+# data and models (licensed, large or private)
+data/raw/
+data/processed/
+models/*.pth.bak
+models/*.onnx
+# never commit custom user audio
+custom_uploads/
+build/
+# video build byproducts (regenerate with video/build_video.py)
+video/mix.wav
+video/frames/
+video/check/
+video/FraudVoice_AI_Demo_long_*.mp4

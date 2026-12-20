@@ -1,0 +1,19 @@
+{
+  "kind": "tts",
+  "created_utc": "2026-12-19T22:14:51+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "sanitized_text": "This could be a scam. Do not send money or codes. Hang up, and call back on a number you already trust.",
+  "normalized_text": "This could be a scam. Do not send money or codes. Hang up, and call back on a number you already trust.",
+  "generation_status": "AVAILABLE",
+  "origin": "LIVE",
+  "voice_id": "3ZFJotntJMBwFIHQ",
+  "audio_ref": null,
+  "sample_rate": 48000,
+  "verification_status": "VERIFIED",
+  "request_id": "vi1Q5N3WoYc",
+  "latency_ms": 1726.0,
+  "estimated_credits": 117.0,
+  "error_code": "NONE",
+  "wav_sha256": "0318ebdbd5a09f4c8a7ddac2cd5fdc6cf417c0a132737de07884863a74be2030"
+}

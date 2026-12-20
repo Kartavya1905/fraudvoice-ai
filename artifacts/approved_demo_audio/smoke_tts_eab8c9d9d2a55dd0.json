@@ -1,0 +1,19 @@
+{
+  "kind": "tts",
+  "created_utc": "2026-12-19T21:39:45+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "sanitized_text": "This is the FraudVoice safety check. If a caller asks for money or a code, hang up and call back on a number you already trust.",
+  "normalized_text": "This is the FraudVoice safety check. If a caller asks for money or a code, hang up and call back on a number you already trust.",
+  "generation_status": "AVAILABLE",
+  "origin": "LIVE",
+  "voice_id": "3ZFJotntJMBwFIHQ",
+  "audio_ref": null,
+  "sample_rate": 48000,
+  "verification_status": "NOT_RUN",
+  "request_id": "v9xQ9woAh2I",
+  "latency_ms": 2082.9,
+  "estimated_credits": 127.0,
+  "error_code": "NONE",
+  "wav_sha256": "df00e03438bbd68eaa4a91a5c6cc275a4c13001a53d358ddfc76381edd5e0d38"
+}

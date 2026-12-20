@@ -1,0 +1,19 @@
+{
+  "kind": "tts",
+  "created_utc": "2026-12-19T22:12:58+00:00",
+  "origin_when_created": "LIVE",
+  "source": "DEMO_LIVE",
+  "sanitized_text": "Do not send money, gift cards, crypto, or any code. Hang up and call back using a number you already trust, such as your contacts or the number on your card. Talk to someone you trust before doing anything. If you already shared details, call your bank on its official number.",
+  "normalized_text": "Do not send money, gift cards, crypto, or any code. Hang up and call back using a number you already trust, such as your contacts or the number on your card. Talk to someone you trust before doing anything. If you already shared details, call your bank on its official number.",
+  "generation_status": "AVAILABLE",
+  "origin": "LIVE",
+  "voice_id": "3ZFJotntJMBwFIHQ",
+  "audio_ref": null,
+  "sample_rate": 48000,
+  "verification_status": "NOT_RUN",
+  "request_id": "zP-UM6lkIAc",
+  "latency_ms": 4225.8,
+  "estimated_credits": 276.0,
+  "error_code": "NONE",
+  "wav_sha256": "a1e63110e0894d78d98a2a14c5967b5e3cb81458a20c78e8e6e240155509e5b8"
+}

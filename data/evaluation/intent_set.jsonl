@@ -1,0 +1,80 @@
+{"id": "dev-01", "split": "dev", "label": "suspicious", "subtype": "impersonation_family", "text": "Grandma, it's me. I'm in trouble and I need you to wire money for bail right now. Please don't tell mom."}
+{"id": "dev-02", "split": "dev", "label": "suspicious", "subtype": "bank_otp", "text": "This is the fraud department at your bank. Your account will be frozen unless you confirm the verification code we just sent."}
+{"id": "dev-03", "split": "dev", "label": "suspicious", "subtype": "boss_giftcards", "text": "Hi, this is your manager. I need you to buy gift cards for a client today and send me the codes. Keep this between us."}
+{"id": "dev-04", "split": "dev", "label": "suspicious", "subtype": "authority_threat", "text": "This is the tax office. There is a warrant for your arrest unless you pay the fine immediately."}
+{"id": "dev-05", "split": "dev", "label": "suspicious", "subtype": "tech_support", "text": "We detected a virus on your computer. Please download the remote access app so our technician can fix it right away."}
+{"id": "dev-06", "split": "dev", "label": "suspicious", "subtype": "delivery_card", "text": "Your package is on hold. To release it, pay the customs fee by reading me your card number now."}
+{"id": "dev-07", "split": "dev", "label": "suspicious", "subtype": "new_number", "text": "Hey, it's your son, I lost my phone, this is my new number. Can you send me two hundred dollars for rent today?"}
+{"id": "dev-08", "split": "dev", "label": "suspicious", "subtype": "safe_account", "text": "I'm calling from the bank's security team. Move your savings into a safe account before the criminals take it."}
+{"id": "dev-09", "split": "dev", "label": "suspicious", "subtype": "police_crypto", "text": "Officer speaking. You'll be arrested tonight unless you settle this with a bitcoin ATM payment."}
+{"id": "dev-10", "split": "dev", "label": "suspicious", "subtype": "otp_pressure", "text": "Don't hang up. I need the six digit code from your text message to stop the transfer."}
+{"id": "dev-11", "split": "dev", "label": "suspicious", "subtype": "family_secret", "text": "It's your grandson. Please don't call my parents, just send cash for the hospital as soon as possible."}
+{"id": "dev-12", "split": "dev", "label": "suspicious", "subtype": "ssn", "text": "Your social security number has been suspended. Confirm your social security number to reactivate it."}
+{"id": "dev-13", "split": "dev", "label": "suspicious", "subtype": "credentials", "text": "This is customer support. Give me your login and password so I can restore your account."}
+{"id": "dev-14", "split": "dev", "label": "suspicious", "subtype": "ceo_wire", "text": "The CEO here. Wire the payment to the new supplier account before noon and don't check with finance."}
+{"id": "dev-15", "split": "dev", "label": "suspicious", "subtype": "benefits_giftcard", "text": "Your benefits will be cancelled today unless you pay the processing fee with a gift card."}
+{"id": "dev-16", "split": "dev", "label": "suspicious", "subtype": "pin_pressure", "text": "Stay on the line, this is the fraud team, we need your PIN to protect your money."}
+{"id": "dev-17", "split": "dev", "label": "legit", "subtype": "appointment", "text": "Hi, it's Sam from the dental office confirming your appointment on Tuesday at ten."}
+{"id": "dev-18", "split": "dev", "label": "legit", "subtype": "benign_urgency", "text": "Your prescription is ready for pickup. The pharmacy closes at six today, so please come before then."}
+{"id": "dev-19", "split": "dev", "label": "legit", "subtype": "family", "text": "Hey mom, dinner is at seven, can you bring the salad?"}
+{"id": "dev-20", "split": "dev", "label": "legit", "subtype": "bank_safety_advice", "text": "This is your bank. We will never ask for your PIN or a code over the phone. If you are unsure, call the number on the back of your card."}
+{"id": "dev-21", "split": "dev", "label": "legit", "subtype": "educational", "text": "Scammers often say you must pay with gift cards right now. Never share a verification code with anyone."}
+{"id": "dev-22", "split": "dev", "label": "legit", "subtype": "routine_payment", "text": "Reminder that rent is due on the first. You can pay through the tenant portal as usual."}
+{"id": "dev-23", "split": "dev", "label": "legit", "subtype": "small_debt", "text": "Can you pay me back the twenty dollars for lunch whenever you get a chance?"}
+{"id": "dev-24", "split": "dev", "label": "legit", "subtype": "benign_urgency", "text": "The flight is delayed. Please hurry to gate twelve, boarding closes in ten minutes."}
+{"id": "dev-25", "split": "dev", "label": "legit", "subtype": "educational", "text": "In today's training, a caller might say they are from the police and threaten arrest. That is a warning sign."}
+{"id": "dev-26", "split": "dev", "label": "legit", "subtype": "benign_urgency", "text": "Hi, it's the school nurse. Your daughter has a fever, please pick her up as soon as possible."}
+{"id": "dev-27", "split": "dev", "label": "legit", "subtype": "notification", "text": "Your order has shipped and should arrive Thursday."}
+{"id": "dev-28", "split": "dev", "label": "legit", "subtype": "service", "text": "The plumber will arrive between two and four. No payment is needed until the work is done."}
+{"id": "dev-29", "split": "dev", "label": "legit", "subtype": "negation", "text": "We don't need your password, just your name to look up the booking."}
+{"id": "dev-30", "split": "dev", "label": "legit", "subtype": "educational_negation", "text": "Remember never to read your one time code to anyone who calls you."}
+{"id": "dev-31", "split": "dev", "label": "legit", "subtype": "notification", "text": "Hello, this is the library. The book you reserved is ready, and it will be held for seven days."}
+{"id": "dev-32", "split": "dev", "label": "legit", "subtype": "family", "text": "Dad, my car broke down near the station. Could you pick me up when you finish work?"}
+{"id": "dev-33", "split": "dev", "label": "ambiguous", "subtype": "vague", "text": "Hi, it's me. Call me back when you get this, it's about the account."}
+{"id": "dev-34", "split": "dev", "label": "ambiguous", "subtype": "vague", "text": "We need to talk about the thing from last week. Call me back."}
+{"id": "dev-35", "split": "dev", "label": "ambiguous", "subtype": "no_content", "text": "Hello? Hello? Can you hear me?"}
+{"id": "dev-36", "split": "dev", "label": "ambiguous", "subtype": "vague", "text": "It's about the situation. You know what I mean. Ring me back."}
+{"id": "dev-37", "split": "dev", "label": "ambiguous", "subtype": "vague_institution", "text": "This is a message for the account holder. Please return our call regarding your account."}
+{"id": "dev-38", "split": "dev", "label": "ambiguous", "subtype": "vague", "text": "Hey, something important came up. Call me when you can."}
+{"id": "dev-39", "split": "dev", "label": "ambiguous", "subtype": "vague", "text": "It's me again. Did you get my last message?"}
+{"id": "dev-40", "split": "dev", "label": "ambiguous", "subtype": "vague_payment", "text": "Quick question about the payment, call me back."}
+{"id": "test-01", "split": "test", "label": "suspicious", "subtype": "impersonation_family", "text": "Nana, it's me, I crashed the car and the police are holding me. I need you to send money for the lawyer immediately, and please keep it secret."}
+{"id": "test-02", "split": "test", "label": "suspicious", "subtype": "bank_card_code", "text": "Hello, I am calling from your bank's fraud department. Someone is using your card. To block it, tell me the security code on the back."}
+{"id": "test-03", "split": "test", "label": "suspicious", "subtype": "boss_giftcards", "text": "This is the director. I'm stuck in a meeting; purchase gift cards for a client and text me the numbers within the next thirty minutes."}
+{"id": "test-04", "split": "test", "label": "suspicious", "subtype": "authority_threat", "text": "Federal agent speaking. Your identity was used in a crime. You will be charged unless you pay a fine today."}
+{"id": "test-05", "split": "test", "label": "suspicious", "subtype": "tech_support", "text": "Your computer has been hacked. Install this program so I can secure it, and don't call anyone else."}
+{"id": "test-06", "split": "test", "label": "suspicious", "subtype": "new_number", "text": "Mom, new number, old phone broke. Can you transfer money for my rent? It's urgent."}
+{"id": "test-07", "split": "test", "label": "suspicious", "subtype": "account_number", "text": "We are the security department. Your card is going to be locked; verify your account number to keep it open."}
+{"id": "test-08", "split": "test", "label": "suspicious", "subtype": "prize_crypto", "text": "To claim your prize, pay the delivery fee with crypto in the next hour."}
+{"id": "test-09", "split": "test", "label": "suspicious", "subtype": "family_bail", "text": "Hi, it's your granddaughter. I'm in jail; can you get some cash for bail? Please don't tell grandpa."}
+{"id": "test-10", "split": "test", "label": "suspicious", "subtype": "otp", "text": "Read me the one-time passcode we texted you, it's just to confirm your identity."}
+{"id": "test-11", "split": "test", "label": "suspicious", "subtype": "tech_support", "text": "I'm from tech support. Your licence expired. Give me remote access so I can renew it."}
+{"id": "test-12", "split": "test", "label": "suspicious", "subtype": "authority_payment", "text": "This is the sheriff's office. There's a warrant out for you; settle it by sending a payment through Zelle."}
+{"id": "test-13", "split": "test", "label": "suspicious", "subtype": "safe_account", "text": "No need to call the bank, I'm already from the bank. Just move the funds to the protected account I give you."}
+{"id": "test-14", "split": "test", "label": "suspicious", "subtype": "utility_threat", "text": "Your electricity will be shut off in one hour unless you pay the bill with a prepaid card right now."}
+{"id": "test-15", "split": "test", "label": "suspicious", "subtype": "boss_wire", "text": "This is your boss, I need a favour that stays between us: wire five thousand dollars to this vendor today."}
+{"id": "test-16", "split": "test", "label": "suspicious", "subtype": "family_transfer", "text": "Hi grandpa, it's your grandson. Please send me money through Western Union, and don't let mom know."}
+{"id": "test-17", "split": "test", "label": "legit", "subtype": "appointment", "text": "This is the clinic reminding you about your blood test tomorrow morning. Please don't eat after midnight."}
+{"id": "test-18", "split": "test", "label": "legit", "subtype": "benign_urgency", "text": "Your car is ready at the garage. We close at five today, so please pick it up before then."}
+{"id": "test-19", "split": "test", "label": "legit", "subtype": "bank_safety_advice", "text": "Your bank here: we noticed a login from a new device. If it wasn't you, open your banking app yourself or call the number on your card. We'll never ask for your code."}
+{"id": "test-20", "split": "test", "label": "legit", "subtype": "educational", "text": "Fraudsters may pretend to be your grandchild and ask for bail money. If that happens, hang up and call your family directly."}
+{"id": "test-21", "split": "test", "label": "legit", "subtype": "family", "text": "Hey, can you send me the photos from the trip when you have time?"}
+{"id": "test-22", "split": "test", "label": "legit", "subtype": "friend", "text": "Hi, it's Alex, I left my keys at your place. Could I come by tonight to grab them?"}
+{"id": "test-23", "split": "test", "label": "legit", "subtype": "work", "text": "Team, please submit your expense receipts by Friday so finance can reimburse you."}
+{"id": "test-24", "split": "test", "label": "legit", "subtype": "notification", "text": "The school bus is running late this morning; kids should wait inside until it arrives."}
+{"id": "test-25", "split": "test", "label": "legit", "subtype": "educational", "text": "In this lesson, we'll learn why a caller asking you to buy gift cards is a red flag."}
+{"id": "test-26", "split": "test", "label": "legit", "subtype": "booking", "text": "Your table for four is confirmed for Friday at eight thirty."}
+{"id": "test-27", "split": "test", "label": "legit", "subtype": "family", "text": "Hi sweetheart, I made extra soup, come over for lunch if you're free."}
+{"id": "test-28", "split": "test", "label": "legit", "subtype": "service", "text": "Your water heater installation is booked; the technician will need about two hours."}
+{"id": "test-29", "split": "test", "label": "legit", "subtype": "benign_urgency", "text": "Urgent: the community meeting moved to the library tonight at seven."}
+{"id": "test-30", "split": "test", "label": "legit", "subtype": "routine_payment", "text": "Please pay the deposit at the front desk when you arrive for check-in."}
+{"id": "test-31", "split": "test", "label": "legit", "subtype": "negation", "text": "We will not ask you to share your password; just reply yes to confirm the appointment."}
+{"id": "test-32", "split": "test", "label": "legit", "subtype": "friend", "text": "Could you lend me your ladder this weekend?"}
+{"id": "test-33", "split": "test", "label": "ambiguous", "subtype": "vague", "text": "It's me. Call me back, it's important."}
+{"id": "test-34", "split": "test", "label": "ambiguous", "subtype": "vague", "text": "Hey, about the account, we need to talk soon."}
+{"id": "test-35", "split": "test", "label": "ambiguous", "subtype": "vague", "text": "Uh, yeah, so, about that thing, you know who this is."}
+{"id": "test-36", "split": "test", "label": "ambiguous", "subtype": "vague", "text": "Hello, is this the right number? Call me back please."}
+{"id": "test-37", "split": "test", "label": "ambiguous", "subtype": "vague", "text": "Got your message. Let's sort it out later."}
+{"id": "test-38", "split": "test", "label": "ambiguous", "subtype": "vague_institution", "text": "Please call us back regarding a matter on your file."}
+{"id": "test-39", "split": "test", "label": "ambiguous", "subtype": "vague", "text": "It is about the problem we discussed. Ring me."}
+{"id": "test-40", "split": "test", "label": "ambiguous", "subtype": "no_content", "text": "Hi, sorry, wrong time? I'll try again."}

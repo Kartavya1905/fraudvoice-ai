@@ -1,0 +1,241 @@
+{
+  "run_utc": "2026-12-19T21:39:40+00:00",
+  "origin": "LIVE",
+  "voice_uid": "3ZFJotntJMBwFIHQ",
+  "voice_name": "Owen",
+  "voices_listed": 1870,
+  "tts": {
+    "sanitized_text": "This is the FraudVoice safety check. If a caller asks for money or a code, hang up and call back on a number you already trust.",
+    "normalized_text": "This is the FraudVoice safety check. If a caller asks for money or a code, hang up and call back on a number you already trust.",
+    "generation_status": "AVAILABLE",
+    "origin": "LIVE",
+    "voice_id": "3ZFJotntJMBwFIHQ",
+    "audio_ref": null,
+    "sample_rate": 48000,
+    "verification_status": "NOT_RUN",
+    "request_id": "v9xQ9woAh2I",
+    "latency_ms": 2082.9,
+    "estimated_credits": 127.0,
+    "error_code": "NONE"
+  },
+  "tts_artifact": "artifacts/approved_demo_audio/smoke_tts_eab8c9d9d2a55dd0.wav",
+  "tts_audio": {
+    "sample_rate": 48000,
+    "bits": 16,
+    "channels": 1,
+    "duration_s": 8.24
+  },
+  "stt": {
+    "status": "AVAILABLE",
+    "transcript": "this is the fraud voice safety check. If a caller asks for money or a code, hang up and call back on a number you already trust.",
+    "segments": [
+      {
+        "text": "this",
+        "start_s": 0.0,
+        "end_s": 0.0
+      },
+      {
+        "text": "is",
+        "start_s": 0.32,
+        "end_s": 0.32
+      },
+      {
+        "text": "the",
+        "start_s": 0.48,
+        "end_s": 0.48
+      },
+      {
+        "text": "fraud",
+        "start_s": 0.72,
+        "end_s": 0.72
+      },
+      {
+        "text": "voice",
+        "start_s": 0.96,
+        "end_s": 0.96
+      },
+      {
+        "text": "safety",
+        "start_s": 1.28,
+        "end_s": 1.28
+      },
+      {
+        "text": "check.",
+        "start_s": 1.6,
+        "end_s": 1.6
+      },
+      {
+        "text": "If",
+        "start_s": 1.92,
+        "end_s": 1.92
+      },
+      {
+        "text": "a",
+        "start_s": 2.48,
+        "end_s": 2.48
+      },
+      {
+        "text": "caller",
+        "start_s": 2.64,
+        "end_s": 2.64
+      },
+      {
+        "text": "asks",
+        "start_s": 2.96,
+        "end_s": 2.96
+      },
+      {
+        "text": "for",
+        "start_s": 3.36,
+        "end_s": 3.36
+      },
+      {
+        "text": "money",
+        "start_s": 3.6,
+        "end_s": 3.6
+      },
+      {
+        "text": "or",
+        "start_s": 3.84,
+        "end_s": 3.84
+      },
+      {
+        "text": "a",
+        "start_s": 4.08,
+        "end_s": 4.08
+      },
+      {
+        "text": "code,",
+        "start_s": 4.24,
+        "end_s": 4.24
+      },
+      {
+        "text": "hang",
+        "start_s": 4.64,
+        "end_s": 4.64
+      },
+      {
+        "text": "up",
+        "start_s": 5.2,
+        "end_s": 5.2
+      },
+      {
+        "text": "and",
+        "start_s": 5.36,
+        "end_s": 5.36
+      },
+      {
+        "text": "call",
+        "start_s": 5.6,
+        "end_s": 5.6
+      },
+      {
+        "text": "back",
+        "start_s": 5.76,
+        "end_s": 5.76
+      },
+      {
+        "text": "on",
+        "start_s": 6.0,
+        "end_s": 6.0
+      },
+      {
+        "text": "a",
+        "start_s": 6.16,
+        "end_s": 6.16
+      },
+      {
+        "text": "number",
+        "start_s": 6.32,
+        "end_s": 6.32
+      },
+      {
+        "text": "you",
+        "start_s": 6.56,
+        "end_s": 6.56
+      },
+      {
+        "text": "already",
+        "start_s": 6.8,
+        "end_s": 6.8
+      },
+      {
+        "text": "trust.",
+        "start_s": 7.28,
+        "end_s": 7.28
+      }
+    ],
+    "provider": "gradium",
+    "origin": "LIVE",
+    "request_id": "jdiVbhuZDuE",
+    "language": "en",
+    "latency_ms": 2395.6,
+    "estimated_credits": 17.0,
+    "limitations": [],
+    "error_code": "NONE"
+  },
+  "round_trip_wer": 0.0769,
+  "notebook_player_renders": true,
+  "invalid_key_result": "AUTH_FAILED",
+  "credits_estimated_session": 144.0,
+  "credits_authoritative_before": {
+    "remaining_credits": 119873.0,
+    "allocated_credits": 120000.0
+  },
+  "credits_authoritative_after": {
+    "remaining_credits": 119728.0,
+    "allocated_credits": 120000.0
+  },
+  "audit": [
+    {
+      "event_id": "2056220b443d",
+      "timestamp": "2026-12-19T21:39:40+00:00",
+      "component": "gradium",
+      "stage": "credits",
+      "status": "AVAILABLE",
+      "duration_ms": 774.95,
+      "estimated_credits": 0.0,
+      "error_category": "NONE"
+    },
+    {
+      "event_id": "9a81f5a76e49",
+      "timestamp": "2026-12-19T21:39:43+00:00",
+      "component": "gradium",
+      "stage": "voices",
+      "status": "AVAILABLE",
+      "duration_ms": 2525.75,
+      "estimated_credits": 0.0,
+      "error_category": "NONE"
+    },
+    {
+      "event_id": "7764dc190f5e",
+      "timestamp": "2026-12-19T21:39:45+00:00",
+      "component": "gradium",
+      "stage": "tts",
+      "status": "AVAILABLE",
+      "duration_ms": 2082.92,
+      "estimated_credits": 127.0,
+      "error_category": "NONE"
+    },
+    {
+      "event_id": "3a22f35965af",
+      "timestamp": "2026-12-19T21:39:47+00:00",
+      "component": "gradium",
+      "stage": "stt",
+      "status": "AVAILABLE",
+      "duration_ms": 2395.57,
+      "estimated_credits": 17.0,
+      "error_category": "NONE"
+    },
+    {
+      "event_id": "54194729629c",
+      "timestamp": "2026-12-19T21:39:48+00:00",
+      "component": "gradium",
+      "stage": "credits",
+      "status": "AVAILABLE",
+      "duration_ms": 370.08,
+      "estimated_credits": 0.0,
+      "error_category": "NONE"
+    }
+  ]
+}

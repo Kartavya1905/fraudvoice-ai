@@ -1,0 +1,117 @@
+{
+ "voice": [
+  "Tlp11Ya34Q22gf67",
+  "Nora"
+ ],
+ "credits_before": {
+  "remaining_credits": 70103.0,
+  "allocated_credits": 120000.0
+ },
+ "credits_after": {
+  "remaining_credits": 68032.0,
+  "allocated_credits": 120000.0
+ },
+ "credits_used": 2071.0,
+ "segments": [
+  {
+   "id": "n01_intro",
+   "chars": 208,
+   "tts_request_id": "5tPkDQfZnOs",
+   "seconds": 14.24,
+   "stt_status": "AVAILABLE",
+   "stt_request_id": "bld9BrsJP8M",
+   "heard": "voice scams now use cloned and synthetic voices. The old advice, listen for a robotic voice, fails because honest services use synthetic voices too. fraud voice AI trusts the conversation, not just the voice.",
+   "wer": 0.061
+  },
+  {
+   "id": "n02_pipeline",
+   "chars": 302,
+   "tts_request_id": "Y3wV2xaBXkc",
+   "seconds": 19.76,
+   "stt_status": "AVAILABLE",
+   "stt_request_id": "n16_MHR8Y2M",
+   "heard": "Each recording gets a quality check. then a small AI voice detector we trained for this project. Gradium speech-to-text turns the call into a timed transcript, and FraudVoice looks for risky requests, money, codes, remote access, secrecy, and pressure. fixed rules combine both signals into one verdict.",
+   "wer": 0.0
+  },
+  {
+   "id": "n03_call",
+   "chars": 64,
+   "tts_request_id": "JfGgYpyNNy0",
+   "seconds": 4.4,
+   "stt_status": "AVAILABLE",
+   "stt_request_id": "xbsD12vABEw",
+   "heard": "here is scenario four, a fictional call read by a gradium voice.",
+   "wer": 0.0
+  },
+  {
+   "id": "n04_verdict",
+   "chars": 263,
+   "tts_request_id": "lgW7SvrxDco",
+   "seconds": 16.72,
+   "stt_status": "AVAILABLE",
+   "stt_request_id": "GzjG__OrjZs",
+   "heard": "verdict likely a scam. The detector rates the voice 95% AI generated, but that is not why it was flagged. The caller claims to be your bank, says stay on the line, and asks for the code you were just sent. Every piece of evidence has a timestamp.",
+   "wer": 0.06
+  },
+  {
+   "id": "n05_guidance",
+   "chars": 50,
+   "tts_request_id": "mZ7CfusSIc8",
+   "seconds": 3.68,
+   "stt_status": "AVAILABLE",
+   "stt_request_id": "RQDMEVkLtzY",
+   "heard": "Then Gradium text-to-speech reads out calm advice.",
+   "wer": 0.0
+  },
+  {
+   "id": "n06_verified",
+   "chars": 131,
+   "tts_request_id": "tc1wV8flnFM",
+   "seconds": 8.48,
+   "stt_status": "AVAILABLE",
+   "stt_request_id": "pjWZ4k3q-cc",
+   "heard": "every spoken warning is played back through Gradium's speech to text to check that each key phrase survived. all 24 passed.",
+   "wer": 0.136
+  },
+  {
+   "id": "n07_contrast",
+   "chars": 195,
+   "tts_request_id": "lm59sz9liB0",
+   "seconds": 14.16,
+   "stt_status": "AVAILABLE",
+   "stt_request_id": "fpKlYviLmIU",
+   "heard": "scenario two is also a synthetic voice, but an ordinary message. verdict, no scam signs, because a synthetic voice alone is not fraud. poor recordings and vague messages get not enough to judge.",
+   "wer": 0.0
+  },
+  {
+   "id": "n08_blind",
+   "chars": 313,
+   "tts_request_id": "mG3dKpOHiIA",
+   "seconds": 19.92,
+   "stt_status": "AVAILABLE",
+   "stt_request_id": "RPjF9GB37Wg",
+   "heard": "we also ran a blind test with no human input. 34 new recordings from Gradium Voices, Windows Voices, and real audiobook speakers. all eight English scam calls were flagged, and none of the 20 harmless ones. On Gradium Voices, the detector reached an AUC of 0.99 against human speech.",
+   "wer": 0.182
+  },
+  {
+   "id": "n09_limits",
+   "chars": 233,
+   "tts_request_id": "btBj4iVV4Yg",
+   "seconds": 15.68,
+   "stt_status": "AVAILABLE",
+   "stt_request_id": "pRJUhCT54uo",
+   "heard": "limits, it is English only, and a Spanish scam call was missed. The detector is less sure about voice engines. It has never heard. It all runs in one tensor tonic notebook, offline by default, with every result labeled live or cached.",
+   "wer": 0.073
+  },
+  {
+   "id": "n10_close",
+   "chars": 58,
+   "tts_request_id": "gBcqAVWj2ys",
+   "seconds": 4.32,
+   "stt_status": "AVAILABLE",
+   "stt_request_id": "W3Be0h3v5S4",
+   "heard": "FraudVoice AI. trust the conversation, not just the voice.",
+   "wer": 0.0
+  }
+ ]
+}

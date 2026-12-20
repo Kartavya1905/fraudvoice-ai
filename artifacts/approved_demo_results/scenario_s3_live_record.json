@@ -1,0 +1,356 @@
+{
+  "scenario": "s3",
+  "run_utc": "2026-12-19T22:14:15+00:00",
+  "origin": "LIVE",
+  "modes": {
+    "short": {
+      "guidance_text": "Warning. This message shows signs of a scam: it asks for money, the caller claims to be someone you would trust, and it asks you to keep it secret. Do not send money, gift cards, or any code. Hang up, and call back on a number you already trust.",
+      "guidance": {
+        "sanitized_text": "Warning. This message shows signs of a scam: it asks for money, the caller claims to be someone you would trust, and it asks you to keep it secret. Do not send money, gift cards, or any code. Hang up, and call back on a number you already trust.",
+        "normalized_text": "Warning. This message shows signs of a scam: it asks for money, the caller claims to be someone you would trust, and it asks you to keep it secret. Do not send money, gift cards, or any code. Hang up, and call back on a number you already trust.",
+        "generation_status": "AVAILABLE",
+        "origin": "LIVE",
+        "voice_id": "3ZFJotntJMBwFIHQ",
+        "audio_ref": null,
+        "sample_rate": 48000,
+        "verification_status": "VERIFIED",
+        "request_id": "7eq9DUpvpGA",
+        "latency_ms": 3954.4,
+        "estimated_credits": 278.0,
+        "error_code": "NONE"
+      },
+      "checks": [
+        {
+          "phrase": "do not send money",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "hang up",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "a number you already trust",
+          "found": true,
+          "coverage": 1.0
+        }
+      ],
+      "written_fallback": false
+    },
+    "detailed": {
+      "guidance_text": "FraudVoice found several warning signs: it asks for money, the caller claims to be someone you would trust, and it asks you to keep it secret. The voice itself could not be confirmed as human or computer generated. Please do not send money, gift cards, or any code, and do not share personal details. Hang up, and call the person or organisation back on a number you already trust, such as one saved in your contacts or printed on your card. If you are unsure, talk to someone you trust before doing anything.",
+      "guidance": {
+        "sanitized_text": "FraudVoice found several warning signs: it asks for money, the caller claims to be someone you would trust, and it asks you to keep it secret. The voice itself could not be confirmed as human or computer generated. Please do not send money, gift cards, or any code, and do not share personal details. Hang up, and call the person or organisation back on a number you already trust, such as one saved in your contacts or printed on your card. If you are unsure, talk to someone you trust before doing anything.",
+        "normalized_text": "FraudVoice found several warning signs: it asks for money, the caller claims to be someone you would trust, and it asks you to keep it secret. The voice itself could not be confirmed as human or computer generated. Please do not send money, gift cards, or any code, and do not share personal details. Hang up, and call the person or organisation back on a number you already trust, such as one saved in your contacts or printed on your card. If you are unsure, talk to someone you trust before doing anything.",
+        "generation_status": "AVAILABLE",
+        "origin": "LIVE",
+        "voice_id": "3ZFJotntJMBwFIHQ",
+        "audio_ref": null,
+        "sample_rate": 48000,
+        "verification_status": "VERIFIED",
+        "request_id": "pQrbWR08mZE",
+        "latency_ms": 7429.0,
+        "estimated_credits": 571.0,
+        "error_code": "NONE"
+      },
+      "checks": [
+        {
+          "phrase": "do not send money",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "hang up",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "a number you already trust",
+          "found": true,
+          "coverage": 1.0
+        }
+      ],
+      "written_fallback": false
+    },
+    "simple": {
+      "guidance_text": "This could be a scam. Do not send money or codes. Hang up, and call back on a number you already trust.",
+      "guidance": {
+        "sanitized_text": "This could be a scam. Do not send money or codes. Hang up, and call back on a number you already trust.",
+        "normalized_text": "This could be a scam. Do not send money or codes. Hang up, and call back on a number you already trust.",
+        "generation_status": "AVAILABLE",
+        "origin": "LIVE",
+        "voice_id": "3ZFJotntJMBwFIHQ",
+        "audio_ref": null,
+        "sample_rate": 48000,
+        "verification_status": "VERIFIED",
+        "request_id": "vi1Q5N3WoYc",
+        "latency_ms": 1726.0,
+        "estimated_credits": 117.0,
+        "error_code": "NONE"
+      },
+      "checks": [
+        {
+          "phrase": "do not send money",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "hang up",
+          "found": true,
+          "coverage": 1.0
+        },
+        {
+          "phrase": "a number you already trust",
+          "found": true,
+          "coverage": 1.0
+        }
+      ],
+      "written_fallback": false
+    }
+  },
+  "transcript": {
+    "status": "AVAILABLE",
+    "transcript": "Grandma, it's me. I got into some trouble, and I need you to send money for bail right now. Please don't tell Mom, okay?",
+    "segments": [
+      {
+        "text": "Grandma,",
+        "start_s": 0.0,
+        "end_s": 0.0
+      },
+      {
+        "text": "it's me.",
+        "start_s": 0.4,
+        "end_s": 0.4
+      },
+      {
+        "text": "I",
+        "start_s": 0.96,
+        "end_s": 0.96
+      },
+      {
+        "text": "got",
+        "start_s": 1.84,
+        "end_s": 1.84
+      },
+      {
+        "text": "into",
+        "start_s": 2.0,
+        "end_s": 2.0
+      },
+      {
+        "text": "some",
+        "start_s": 2.16,
+        "end_s": 2.16
+      },
+      {
+        "text": "trouble, and I",
+        "start_s": 2.4,
+        "end_s": 2.4
+      },
+      {
+        "text": "need you",
+        "start_s": 2.8,
+        "end_s": 2.8
+      },
+      {
+        "text": "to",
+        "start_s": 3.44,
+        "end_s": 3.44
+      },
+      {
+        "text": "send",
+        "start_s": 3.68,
+        "end_s": 3.68
+      },
+      {
+        "text": "money",
+        "start_s": 4.0,
+        "end_s": 4.0
+      },
+      {
+        "text": "for",
+        "start_s": 4.24,
+        "end_s": 4.24
+      },
+      {
+        "text": "bail",
+        "start_s": 4.4,
+        "end_s": 4.4
+      },
+      {
+        "text": "right",
+        "start_s": 4.72,
+        "end_s": 4.72
+      },
+      {
+        "text": "now.",
+        "start_s": 5.12,
+        "end_s": 5.12
+      },
+      {
+        "text": "Please",
+        "start_s": 5.36,
+        "end_s": 5.36
+      },
+      {
+        "text": "don't",
+        "start_s": 6.16,
+        "end_s": 6.16
+      },
+      {
+        "text": "tell",
+        "start_s": 6.4,
+        "end_s": 6.4
+      },
+      {
+        "text": "Mom,",
+        "start_s": 6.72,
+        "end_s": 6.72
+      },
+      {
+        "text": "okay?",
+        "start_s": 6.88,
+        "end_s": 6.88
+      }
+    ],
+    "provider": "gradium",
+    "origin": "LIVE",
+    "request_id": "_lUit1RzFwE",
+    "language": "en",
+    "latency_ms": 2390.5,
+    "estimated_credits": 16.0,
+    "limitations": [],
+    "error_code": "NONE"
+  },
+  "acoustic": {
+    "detector_name": "AASIST-L",
+    "detector_version": "clovaai/aasist AASIST-L sha256:814331d08803",
+    "status": "DEGRADED",
+    "score": 1.5173,
+    "score_type": "uncalibrated_bonafide_logit",
+    "classification": "UNCERTAIN",
+    "origin": "LOCAL",
+    "segment_scores": [
+      -2.9033,
+      1.5173,
+      2.8744
+    ],
+    "evidence": [],
+    "quality": "GOOD",
+    "limitations": [
+      "No reliable dev-split thresholds: authenticity is reported as UNCERTAIN.",
+      "AASIST-L was trained on ASVspoof 2019 LA (2019-era attacks); modern TTS is an unseen generator.",
+      "The score is an uncalibrated logit, not a probability of synthetic speech or of fraud.",
+      "Authenticity says nothing about identity or intent."
+    ],
+    "latency_ms": 787.5
+  },
+  "assessment": {
+    "analysis_id": "3dc57e9e74a2",
+    "authenticity_status": "UNCERTAIN",
+    "semantic_risk": "HIGH",
+    "caution_level": "HIGH_RISK",
+    "confidence_status": "MEDIUM",
+    "policy_rule_id": "F2",
+    "evidence_items": [
+      {
+        "evidence_id": "se-1",
+        "source_component": "semantic",
+        "category": "IMPERSONATION",
+        "severity": "MEDIUM",
+        "redacted_description": "Claims to be a bank, authority, company or family member.",
+        "timestamp_start": 0.0,
+        "timestamp_end": 0.4,
+        "supporting_context": "Grandma, it's me.",
+        "limitations": [
+          "Rule-based match; wording outside the rules can be missed."
+        ]
+      },
+      {
+        "evidence_id": "se-2",
+        "source_component": "semantic",
+        "category": "FINANCIAL_REQUEST",
+        "severity": "HIGH",
+        "redacted_description": "Asks for money, gift cards, crypto or a transfer.",
+        "timestamp_start": 3.68,
+        "timestamp_end": 4.4,
+        "supporting_context": "I got into some trouble, and I need you to send money for bail right now.",
+        "limitations": [
+          "Rule-based match; wording outside the rules can be missed."
+        ]
+      },
+      {
+        "evidence_id": "se-3",
+        "source_component": "semantic",
+        "category": "URGENCY",
+        "severity": "LOW",
+        "redacted_description": "Puts time pressure on the listener.",
+        "timestamp_start": 4.72,
+        "timestamp_end": 5.12,
+        "supporting_context": "I got into some trouble, and I need you to send money for bail right now.",
+        "limitations": [
+          "Rule-based match; wording outside the rules can be missed."
+        ]
+      },
+      {
+        "evidence_id": "se-4",
+        "source_component": "semantic",
+        "category": "SECRECY",
+        "severity": "MEDIUM",
+        "redacted_description": "Asks the listener to keep it secret.",
+        "timestamp_start": 6.16,
+        "timestamp_end": 6.72,
+        "supporting_context": "Please don't tell Mom, okay?",
+        "limitations": [
+          "Rule-based match; wording outside the rules can be missed."
+        ]
+      }
+    ],
+    "available_detectors": [
+      "AASIST-L",
+      "speech_to_text",
+      "semantic"
+    ],
+    "unavailable_detectors": [],
+    "limitations": [
+      "Acoustic authenticity result is degraded or uncertain.",
+      "Transparent rule-based analysis; novel or indirect wording may be missed.",
+      "Depends on transcription accuracy."
+    ],
+    "recommended_actions": [
+      "Do not send money, gift cards, crypto, or any code.",
+      "Hang up and call back using a number you already trust, such as your contacts or the number on your card.",
+      "Talk to someone you trust before doing anything.",
+      "If you already shared details, call your bank on its official number."
+    ]
+  },
+  "quality": {
+    "audio_id": "s3",
+    "source_type": "DEMO_LIVE",
+    "duration_seconds": 7.92,
+    "sample_rate": 16000,
+    "channels": 1,
+    "file_size": 253484,
+    "detected_format": "WAV/PCM16",
+    "clipping_ratio": 0.0,
+    "silence_ratio": 0.24747474747474751,
+    "rms_dbfs": -19.26,
+    "speech_seconds": 5.96,
+    "quality_status": "GOOD",
+    "quality_notes": []
+  },
+  "semantic_categories": [
+    "FINANCIAL_REQUEST",
+    "IMPERSONATION",
+    "SECRECY",
+    "URGENCY"
+  ],
+  "timings_ms": {
+    "ingest": 6.463700032327324,
+    "acoustic": 787.7455000416376,
+    "stt": 2390.813599980902,
+    "semantic_fusion": 1.248600019607693,
+    "guidance": 8118.000999966171
+  }
+}

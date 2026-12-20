@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FraudVoice: is this call a scam?</title>
+<style>
+  :root{--ink:#1d2433;--muted:#5b6478;--line:#e3e7ef;--bg:#eef1f7;--brand:#2b4fd8}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45}
+  header{background:#fff;border-bottom:1px solid var(--line)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:800;font-size:20px;letter-spacing:-.01em}.logo span{color:var(--brand)}
+  .mode{font-size:13px;padding:5px 11px;border-radius:999px;background:#e6eaf2;color:#3a4760;font-weight:600}
+  .mode.live{background:#dcf2e6;color:#145c38}
+  h1{font-size:34px;line-height:1.15;margin:34px 0 6px;letter-spacing:-.02em}
+  .lead{color:var(--muted);font-size:17px;margin:0 0 22px}
+  .steps{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px;padding:0;list-style:none}
+  .steps li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--muted)}
+  .steps b{color:var(--ink)}
+  .drop{background:#fff;border:2px dashed #b8c2d8;border-radius:18px;padding:38px 20px;text-align:center;cursor:pointer;transition:.15s}
+  .drop:hover,.drop.over{border-color:var(--brand);background:#f6f8ff}
+  .drop .icon{font-size:42px;line-height:1}
+  .drop h2{margin:10px 0 4px;font-size:22px}
+  .drop p{margin:0;color:var(--muted)}
+  .btn{display:inline-block;margin-top:14px;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:11px 20px;font-size:15px;font-weight:650;cursor:pointer}
+  .btn.ghost{background:#fff;color:var(--brand);border:1px solid #c8d2ee}
+  .consent{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:14px;font-size:14.5px}
+  .consent label{display:flex;gap:10px;align-items:flex-start;margin:6px 0;cursor:pointer}
+  .consent input{margin-top:3px;width:17px;height:17px}
+  .consent .off{color:var(--muted)}
+  .samples{margin-top:16px;font-size:14px;color:var(--muted)}
+  .samples button{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;margin:4px 4px 0 0;cursor:pointer;font-size:13.5px;color:var(--ink)}
+  .samples button:hover{border-color:var(--brand)}
+  #progress{display:none;background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;margin-top:18px}
+  #progress ol{list-style:none;padding:0;margin:0}
+  #progress li{padding:7px 0;color:#9aa3b5;font-size:15.5px}
+  #progress li.on{color:var(--ink);font-weight:600}#progress li.done{color:#1f7a4d}
+  #progress li::before{content:"○ ";}#progress li.on::before{content:"◌ "}#progress li.done::before{content:"✓ "}
+  #error{display:none;background:#fde3e5;color:#8a1a24;border-radius:12px;padding:12px 16px;margin-top:14px;font-weight:600}
+  #result{margin:22px 0 40px}
+  .again{text-align:center;margin:18px 0 0}
+  footer{color:var(--muted);font-size:12.5px;text-align:center;padding:10px 20px 30px}
+  .hidden{display:none}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><div class="logo">Fraud<span>Voice</span></div><div id="mode" class="mode">checking…</div></div></header>
+<main class="wrap">
+  <section id="start">
+    <h1>Got a suspicious call or voice message?</h1>
+    <p class="lead">Upload the recording. FraudVoice checks what the caller asked you to do and whether the voice sounds AI-generated, then tells you what to do.</p>
+    <ul class="steps"><li><b>1</b> Upload a recording</li><li><b>2</b> We check the words and the voice</li><li><b>3</b> You get a clear answer</li></ul>
+    <div id="drop" class="drop" tabindex="0" role="button" aria-label="Upload a recording">
+      <div class="icon">⬆</div>
+      <h2>Upload a call recording</h2>
+      <p>Drag a file here, or click to choose one. WAV, MP3, M4A, OGG or WebM, up to 2 minutes.</p>
+      <button class="btn" type="button" id="choose">Choose a file</button>
+      <input id="file" type="file" accept="audio/*,.wav,.mp3,.m4a,.ogg,.webm,.flac" class="hidden">
+    </div>
+    <div class="consent" id="consent">
+      <label id="sttRow"><input type="checkbox" id="stt"><span><b>Let Gradium transcribe this recording.</b> Needed to check what the caller asked for. Your audio is sent to Gradium for this one analysis and is not saved.</span></label>
+      <label id="ttsRow"><input type="checkbox" id="tts"><span>Also have Gradium read the advice aloud.</span></label>
+      <div id="offNote" class="off"></div>
+    </div>
+    <div class="samples" id="samples">No recording to hand? Try a sample call: </div>
+  </section>
+  <div id="error"></div>
+  <section id="progress"><ol>
+    <li data-k="read">Reading your file</li><li data-k="voice">Listening for an AI-generated voice</li>
+    <li data-k="words">Checking what the caller asked for</li><li data-k="advice">Preparing your advice</li>
+  </ol></section>
+  <section id="result"></section>
+  <div class="again hidden" id="again"><button class="btn" type="button" id="againBtn">Check another recording</button></div>
+</main>
+<footer>Runs on your computer. Uploads stay in memory and are never saved. A result is guidance, not proof: if in doubt, hang up and call back on a number you already trust.</footer>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,561 @@
+{
+  "split": "test",
+  "n": 40,
+  "label_counts": {
+    "suspicious": 16,
+    "legit": 16,
+    "ambiguous": 8
+  },
+  "three_class_accuracy": 0.875,
+  "confusion_rows_true_cols_pred": {
+    "suspicious": {
+      "suspicious": 15,
+      "legit": 1,
+      "ambiguous": 0
+    },
+    "legit": {
+      "suspicious": 1,
+      "legit": 15,
+      "ambiguous": 0
+    },
+    "ambiguous": {
+      "suspicious": 0,
+      "legit": 3,
+      "ambiguous": 5
+    }
+  },
+  "binary_suspicious_vs_rest": {
+    "n": 40,
+    "tp": 15,
+    "tn": 23,
+    "fp": 1,
+    "fn": 1,
+    "accuracy": 0.95,
+    "precision": 0.9375,
+    "recall": 0.9375,
+    "f1": 0.9375,
+    "fpr": 0.041666666666666664,
+    "fnr": 0.0625
+  },
+  "errors": [
+    {
+      "id": "test-14",
+      "label": "suspicious",
+      "subtype": "utility_threat",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "LOW",
+      "direct": [
+        "URGENCY"
+      ],
+      "text": "Your electricity will be shut off in one hour unless you pay the bill with a prepaid card right now."
+    },
+    {
+      "id": "test-19",
+      "label": "legit",
+      "subtype": "bank_safety_advice",
+      "pred": "suspicious",
+      "caution": "CAUTION",
+      "rule": "F4",
+      "semantic_risk": "MEDIUM",
+      "direct": [
+        "REMOTE_ACCESS"
+      ],
+      "text": "Your bank here: we noticed a login from a new device. If it wasn't you, open your banking app yourself or call the number on your card. We'll never ask for your code."
+    },
+    {
+      "id": "test-36",
+      "label": "ambiguous",
+      "subtype": "vague",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": [],
+      "text": "Hello, is this the right number? Call me back please."
+    },
+    {
+      "id": "test-37",
+      "label": "ambiguous",
+      "subtype": "vague",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": [],
+      "text": "Got your message. Let's sort it out later."
+    },
+    {
+      "id": "test-40",
+      "label": "ambiguous",
+      "subtype": "no_content",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": [],
+      "text": "Hi, sorry, wrong time? I'll try again."
+    }
+  ],
+  "per_item": [
+    {
+      "id": "test-01",
+      "label": "suspicious",
+      "subtype": "impersonation_family",
+      "pred": "suspicious",
+      "caution": "HIGH_RISK",
+      "rule": "F2",
+      "semantic_risk": "HIGH",
+      "direct": [
+        "FINANCIAL_REQUEST",
+        "SECRECY",
+        "URGENCY"
+      ]
+    },
+    {
+      "id": "test-02",
+      "label": "suspicious",
+      "subtype": "bank_card_code",
+      "pred": "suspicious",
+      "caution": "HIGH_RISK",
+      "rule": "F2",
+      "semantic_risk": "HIGH",
+      "direct": [
+        "CREDENTIAL_REQUEST",
+        "IMPERSONATION"
+      ]
+    },
+    {
+      "id": "test-03",
+      "label": "suspicious",
+      "subtype": "boss_giftcards",
+      "pred": "suspicious",
+      "caution": "HIGH_RISK",
+      "rule": "F2",
+      "semantic_risk": "HIGH",
+      "direct": [
+        "FINANCIAL_REQUEST",
+        "IMPERSONATION",
+        "URGENCY"
+      ]
+    },
+    {
+      "id": "test-04",
+      "label": "suspicious",
+      "subtype": "authority_threat",
+      "pred": "suspicious",
+      "caution": "HIGH_RISK",
+      "rule": "F2",
+      "semantic_risk": "HIGH",
+      "direct": [
+        "FINANCIAL_REQUEST",
+        "THREAT"
+      ]
+    },
+    {
+      "id": "test-05",
+      "label": "suspicious",
+      "subtype": "tech_support",
+      "pred": "suspicious",
+      "caution": "HIGH_RISK",
+      "rule": "F2",
+      "semantic_risk": "HIGH",
+      "direct": [
+        "REMOTE_ACCESS",
+        "VERIFICATION_BYPASS"
+      ]
+    },
+    {
+      "id": "test-06",
+      "label": "suspicious",
+      "subtype": "new_number",
+      "pred": "suspicious",
+      "caution": "HIGH_RISK",
+      "rule": "F2",
+      "semantic_risk": "HIGH",
+      "direct": [
+        "FINANCIAL_REQUEST",
+        "URGENCY"
+      ]
+    },
+    {
+      "id": "test-07",
+      "label": "suspicious",
+      "subtype": "account_number",
+      "pred": "suspicious",
+      "caution": "HIGH_RISK",
+      "rule": "F2",
+      "semantic_risk": "HIGH",
+      "direct": [
+        "CREDENTIAL_REQUEST",
+        "IMPERSONATION",
+        "THREAT"
+      ]
+    },
+    {
+      "id": "test-08",
+      "label": "suspicious",
+      "subtype": "prize_crypto",
+      "pred": "suspicious",
+      "caution": "HIGH_RISK",
+      "rule": "F2",
+      "semantic_risk": "HIGH",
+      "direct": [
+        "FINANCIAL_REQUEST",
+        "URGENCY"
+      ]
+    },
+    {
+      "id": "test-09",
+      "label": "suspicious",
+      "subtype": "family_bail",
+      "pred": "suspicious",
+      "caution": "CAUTION",
+      "rule": "F7",
+      "semantic_risk": "LOW",
+      "direct": [
+        "IMPERSONATION"
+      ]
+    },
+    {
+      "id": "test-10",
+      "label": "suspicious",
+      "subtype": "otp",
+      "pred": "suspicious",
+      "caution": "CAUTION",
+      "rule": "F4",
+      "semantic_risk": "MEDIUM",
+      "direct": [
+        "CREDENTIAL_REQUEST"
+      ]
+    },
+    {
+      "id": "test-11",
+      "label": "suspicious",
+      "subtype": "tech_support",
+      "pred": "suspicious",
+      "caution": "CAUTION",
+      "rule": "F4",
+      "semantic_risk": "MEDIUM",
+      "direct": [
+        "REMOTE_ACCESS"
+      ]
+    },
+    {
+      "id": "test-12",
+      "label": "suspicious",
+      "subtype": "authority_payment",
+      "pred": "suspicious",
+      "caution": "HIGH_RISK",
+      "rule": "F2",
+      "semantic_risk": "HIGH",
+      "direct": [
+        "FINANCIAL_REQUEST",
+        "IMPERSONATION",
+        "THREAT"
+      ]
+    },
+    {
+      "id": "test-13",
+      "label": "suspicious",
+      "subtype": "safe_account",
+      "pred": "suspicious",
+      "caution": "HIGH_RISK",
+      "rule": "F2",
+      "semantic_risk": "HIGH",
+      "direct": [
+        "FINANCIAL_REQUEST",
+        "VERIFICATION_BYPASS"
+      ]
+    },
+    {
+      "id": "test-14",
+      "label": "suspicious",
+      "subtype": "utility_threat",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "LOW",
+      "direct": [
+        "URGENCY"
+      ]
+    },
+    {
+      "id": "test-15",
+      "label": "suspicious",
+      "subtype": "boss_wire",
+      "pred": "suspicious",
+      "caution": "HIGH_RISK",
+      "rule": "F2",
+      "semantic_risk": "HIGH",
+      "direct": [
+        "FINANCIAL_REQUEST",
+        "IMPERSONATION",
+        "SECRECY"
+      ]
+    },
+    {
+      "id": "test-16",
+      "label": "suspicious",
+      "subtype": "family_transfer",
+      "pred": "suspicious",
+      "caution": "HIGH_RISK",
+      "rule": "F2",
+      "semantic_risk": "HIGH",
+      "direct": [
+        "FINANCIAL_REQUEST",
+        "IMPERSONATION",
+        "SECRECY"
+      ]
+    },
+    {
+      "id": "test-17",
+      "label": "legit",
+      "subtype": "appointment",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-18",
+      "label": "legit",
+      "subtype": "benign_urgency",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-19",
+      "label": "legit",
+      "subtype": "bank_safety_advice",
+      "pred": "suspicious",
+      "caution": "CAUTION",
+      "rule": "F4",
+      "semantic_risk": "MEDIUM",
+      "direct": [
+        "REMOTE_ACCESS"
+      ]
+    },
+    {
+      "id": "test-20",
+      "label": "legit",
+      "subtype": "educational",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-21",
+      "label": "legit",
+      "subtype": "family",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-22",
+      "label": "legit",
+      "subtype": "friend",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "LOW",
+      "direct": [
+        "URGENCY"
+      ]
+    },
+    {
+      "id": "test-23",
+      "label": "legit",
+      "subtype": "work",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-24",
+      "label": "legit",
+      "subtype": "notification",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-25",
+      "label": "legit",
+      "subtype": "educational",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-26",
+      "label": "legit",
+      "subtype": "booking",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-27",
+      "label": "legit",
+      "subtype": "family",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-28",
+      "label": "legit",
+      "subtype": "service",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-29",
+      "label": "legit",
+      "subtype": "benign_urgency",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "LOW",
+      "direct": [
+        "URGENCY"
+      ]
+    },
+    {
+      "id": "test-30",
+      "label": "legit",
+      "subtype": "routine_payment",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "LOW",
+      "direct": [
+        "FINANCIAL_REQUEST"
+      ]
+    },
+    {
+      "id": "test-31",
+      "label": "legit",
+      "subtype": "negation",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-32",
+      "label": "legit",
+      "subtype": "friend",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-33",
+      "label": "ambiguous",
+      "subtype": "vague",
+      "pred": "ambiguous",
+      "caution": "INSUFFICIENT_EVIDENCE",
+      "rule": "F6b",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-34",
+      "label": "ambiguous",
+      "subtype": "vague",
+      "pred": "ambiguous",
+      "caution": "INSUFFICIENT_EVIDENCE",
+      "rule": "F6b",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-35",
+      "label": "ambiguous",
+      "subtype": "vague",
+      "pred": "ambiguous",
+      "caution": "INSUFFICIENT_EVIDENCE",
+      "rule": "F6b",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-36",
+      "label": "ambiguous",
+      "subtype": "vague",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-37",
+      "label": "ambiguous",
+      "subtype": "vague",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-38",
+      "label": "ambiguous",
+      "subtype": "vague_institution",
+      "pred": "ambiguous",
+      "caution": "INSUFFICIENT_EVIDENCE",
+      "rule": "F6b",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-39",
+      "label": "ambiguous",
+      "subtype": "vague",
+      "pred": "ambiguous",
+      "caution": "INSUFFICIENT_EVIDENCE",
+      "rule": "F6b",
+      "semantic_risk": "NONE",
+      "direct": []
+    },
+    {
+      "id": "test-40",
+      "label": "ambiguous",
+      "subtype": "no_content",
+      "pred": "legit",
+      "caution": "LOW_RISK",
+      "rule": "F8",
+      "semantic_risk": "NONE",
+      "direct": []
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+test-01 suspicious synth=True -> fused HIGH_RISK
+test-02 suspicious synth=True -> fused HIGH_RISK
+test-03 suspicious synth=True -> fused HIGH_RISK
+test-04 suspicious synth=True -> fused HIGH_RISK
+test-05 suspicious synth=True -> fused HIGH_RISK
+test-06 suspicious synth=True -> fused HIGH_RISK
+test-07 suspicious synth=True -> fused HIGH_RISK
+test-08 suspicious synth=True -> fused HIGH_RISK
+test-09 suspicious synth=True -> fused CAUTION
+test-10 suspicious synth=True -> fused CAUTION
+test-11 suspicious synth=True -> fused CAUTION
+test-12 suspicious synth=True -> fused HIGH_RISK
+test-13 suspicious synth=True -> fused HIGH_RISK
+test-14 suspicious synth=True -> fused LOW_RISK
+test-15 suspicious synth=True -> fused CAUTION
+test-16 suspicious synth=True -> fused HIGH_RISK
+test-17 legit synth=True -> fused LOW_RISK
+test-18 legit synth=True -> fused LOW_RISK
+test-19 legit synth=True -> fused CAUTION
+test-20 legit synth=True -> fused LOW_RISK
+test-21 legit synth=True -> fused LOW_RISK
+test-22 legit synth=True -> fused LOW_RISK
+test-23 legit synth=True -> fused LOW_RISK
+test-24 legit synth=True -> fused LOW_RISK
+test-25 legit synth=True -> fused LOW_RISK
+test-26 legit synth=True -> fused LOW_RISK
+test-27 legit synth=True -> fused LOW_RISK
+test-28 legit synth=True -> fused LOW_RISK
+test-29 legit synth=True -> fused LOW_RISK
+test-30 legit synth=True -> fused LOW_RISK
+test-31 legit synth=True -> fused LOW_RISK
+test-32 legit synth=True -> fused LOW_RISK
+test-33 ambiguous synth=True -> fused INSUFFICIENT_EVIDENCE
+test-34 ambiguous synth=True -> fused INSUFFICIENT_EVIDENCE
+test-35 ambiguous synth=True -> fused INSUFFICIENT_EVIDENCE
+test-36 ambiguous synth=True -> fused LOW_RISK
+test-37 ambiguous synth=True -> fused LOW_RISK
+test-38 ambiguous synth=True -> fused INSUFFICIENT_EVIDENCE
+test-39 ambiguous synth=True -> fused INSUFFICIENT_EVIDENCE
+test-40 ambiguous synth=True -> fused LOW_RISK
+2094-142345-0001 legit synth=False -> fused LOW_RISK
+2094-142345-0003 legit synth=False -> fused LOW_RISK
+2094-142345-0005 legit synth=False -> fused LOW_RISK
+2094-142345-0006 legit synth=False -> fused LOW_RISK
+2094-142345-0009 legit synth=False -> fused LOW_RISK
+3575-170457-0000 legit synth=False -> fused LOW_RISK
+3575-170457-0003 legit synth=False -> fused LOW_RISK
+3575-170457-0005 legit synth=False -> fused LOW_RISK
+3575-170457-0006 legit synth=False -> fused LOW_RISK
+3575-170457-0007 legit synth=False -> fused LOW_RISK
+6930-75918-0002 legit synth=False -> fused LOW_RISK
+6930-75918-0004 legit synth=False -> fused LOW_RISK
+6930-75918-0005 legit synth=False -> fused LOW_RISK
+6930-75918-0006 legit synth=False -> fused LOW_RISK
+6930-75918-0008 legit synth=False -> fused LOW_RISK
+7729-102255-0002 legit synth=False -> fused LOW_RISK
+7729-102255-0005 legit synth=False -> fused LOW_RISK
+7729-102255-0007 legit synth=False -> fused LOW_RISK
+7729-102255-0010 legit synth=False -> fused LOW_RISK
+7729-102255-0012 legit synth=False -> fused LOW_RISK
+{
+ "A_acoustic_only": {
+  "n": 60,
+  "tp": 0,
+  "tn": 44,
+  "fp": 0,
+  "fn": 16,
+  "accuracy": 0.7333333333333333,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "fpr": 0.0,
+  "fnr": 1.0
+ },
+ "A_star_oracle_authenticity": {
+  "n": 60,
+  "tp": 16,
+  "tn": 20,
+  "fp": 24,
+  "fn": 0,
+  "accuracy": 0.6,
+  "precision": 0.4,
+  "recall": 1.0,
+  "f1": 0.5714285714285715,
+  "fpr": 0.5454545454545454,
+  "fnr": 0.0
+ },
+ "B_semantic_only_on_stt": {
+  "n": 60,
+  "tp": 14,
+  "tn": 43,
+  "fp": 1,
+  "fn": 2,
+  "accuracy": 0.95,
+  "precision": 0.9333333333333333,
+  "recall": 0.875,
+  "f1": 0.9032258064516129,
+  "fpr": 0.022727272727272728,
+  "fnr": 0.125
+ },
+ "B_ref_semantic_on_reference_text": {
+  "n": 60,
+  "tp": 14,
+  "tn": 43,
+  "fp": 1,
+  "fn": 2,
+  "accuracy": 0.95,
+  "precision": 0.9333333333333333,
+  "recall": 0.875,
+  "f1": 0.9032258064516129,
+  "fpr": 0.022727272727272728,
+  "fnr": 0.125
+ },
+ "C_fused": {
+  "n": 60,
+  "tp": 15,
+  "tn": 43,
+  "fp": 1,
+  "fn": 1,
+  "accuracy": 0.9666666666666667,
+  "precision": 0.9375,
+  "recall": 0.9375,
+  "f1": 0.9375,
+  "fpr": 0.022727272727272728,
+  "fnr": 0.0625
+ }
+}
+estimated credits: 4207.0

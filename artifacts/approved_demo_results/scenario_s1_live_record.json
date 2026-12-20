@@ -1,0 +1,240 @@
+{
+  "scenario": "s1",
+  "run_utc": "2026-12-19T22:13:15+00:00",
+  "origin": "LIVE",
+  "modes": {
+    "short": {
+      "guidance_text": "No strong warning signs were found in this message.",
+      "guidance": {
+        "sanitized_text": "No strong warning signs were found in this message.",
+        "normalized_text": "No strong warning signs were found in this message.",
+        "generation_status": "AVAILABLE",
+        "origin": "LIVE",
+        "voice_id": "3ZFJotntJMBwFIHQ",
+        "audio_ref": null,
+        "sample_rate": 48000,
+        "verification_status": "VERIFIED",
+        "request_id": "AAzGKOhqNAY",
+        "latency_ms": 888.7,
+        "estimated_credits": 58.0,
+        "error_code": "NONE"
+      },
+      "checks": [
+        {
+          "phrase": "no strong warning signs",
+          "found": true,
+          "coverage": 1.0
+        }
+      ],
+      "written_fallback": false
+    },
+    "detailed": {
+      "guidance_text": "No strong warning signs were found in this message. It does not ask for money, codes, or access, and it does not pressure you. As always, if anyone asks for money or codes, check with them using a number you already trust.",
+      "guidance": {
+        "sanitized_text": "No strong warning signs were found in this message. It does not ask for money, codes, or access, and it does not pressure you. As always, if anyone asks for money or codes, check with them using a number you already trust.",
+        "normalized_text": "No strong warning signs were found in this message. It does not ask for money, codes, or access, and it does not pressure you. As always, if anyone asks for money or codes, check with them using a number you already trust.",
+        "generation_status": "AVAILABLE",
+        "origin": "LIVE",
+        "voice_id": "3ZFJotntJMBwFIHQ",
+        "audio_ref": null,
+        "sample_rate": 48000,
+        "verification_status": "VERIFIED",
+        "request_id": "wY7O3mErmMc",
+        "latency_ms": 3550.2,
+        "estimated_credits": 251.0,
+        "error_code": "NONE"
+      },
+      "checks": [
+        {
+          "phrase": "no strong warning signs",
+          "found": true,
+          "coverage": 1.0
+        }
+      ],
+      "written_fallback": false
+    },
+    "simple": {
+      "guidance_text": "This looks okay. No strong warning signs were found.",
+      "guidance": {
+        "sanitized_text": "This looks okay. No strong warning signs were found.",
+        "normalized_text": "This looks okay. No strong warning signs were found.",
+        "generation_status": "AVAILABLE",
+        "origin": "LIVE",
+        "voice_id": "3ZFJotntJMBwFIHQ",
+        "audio_ref": null,
+        "sample_rate": 48000,
+        "verification_status": "VERIFIED",
+        "request_id": "WMmuU6dq70k",
+        "latency_ms": 999.9,
+        "estimated_credits": 60.0,
+        "error_code": "NONE"
+      },
+      "checks": [
+        {
+          "phrase": "no strong warning signs",
+          "found": true,
+          "coverage": 1.0
+        }
+      ],
+      "written_fallback": false
+    }
+  },
+  "transcript": {
+    "status": "AVAILABLE",
+    "transcript": "These thoughts agitated me all day, and my imagination scarcely calmed down after several hours' sleep.",
+    "segments": [
+      {
+        "text": "These",
+        "start_s": 0.0,
+        "end_s": 0.0
+      },
+      {
+        "text": "thoughts",
+        "start_s": 0.88,
+        "end_s": 0.88
+      },
+      {
+        "text": "agitated me",
+        "start_s": 1.28,
+        "end_s": 1.28
+      },
+      {
+        "text": "all",
+        "start_s": 1.92,
+        "end_s": 1.92
+      },
+      {
+        "text": "day,",
+        "start_s": 2.32,
+        "end_s": 2.32
+      },
+      {
+        "text": "and",
+        "start_s": 2.64,
+        "end_s": 2.64
+      },
+      {
+        "text": "my",
+        "start_s": 2.96,
+        "end_s": 2.96
+      },
+      {
+        "text": "imagination",
+        "start_s": 3.12,
+        "end_s": 3.12
+      },
+      {
+        "text": "scarcely",
+        "start_s": 3.76,
+        "end_s": 3.76
+      },
+      {
+        "text": "calmed",
+        "start_s": 4.4,
+        "end_s": 4.4
+      },
+      {
+        "text": "down",
+        "start_s": 4.72,
+        "end_s": 4.72
+      },
+      {
+        "text": "after",
+        "start_s": 5.04,
+        "end_s": 5.04
+      },
+      {
+        "text": "several",
+        "start_s": 5.36,
+        "end_s": 5.36
+      },
+      {
+        "text": "hours'",
+        "start_s": 5.84,
+        "end_s": 5.84
+      },
+      {
+        "text": "sleep.",
+        "start_s": 6.24,
+        "end_s": 6.24
+      }
+    ],
+    "provider": "gradium",
+    "origin": "LIVE",
+    "request_id": "FoW-9awBviE",
+    "language": "en",
+    "latency_ms": 1994.3,
+    "estimated_credits": 14.0,
+    "limitations": [],
+    "error_code": "NONE"
+  },
+  "acoustic": {
+    "detector_name": "AASIST-L",
+    "detector_version": "clovaai/aasist AASIST-L sha256:814331d08803",
+    "status": "DEGRADED",
+    "score": -0.1871,
+    "score_type": "uncalibrated_bonafide_logit",
+    "classification": "UNCERTAIN",
+    "origin": "LOCAL",
+    "segment_scores": [
+      2.4788,
+      -0.8943,
+      -0.1871
+    ],
+    "evidence": [],
+    "quality": "GOOD",
+    "limitations": [
+      "No reliable dev-split thresholds: authenticity is reported as UNCERTAIN.",
+      "AASIST-L was trained on ASVspoof 2019 LA (2019-era attacks); modern TTS is an unseen generator.",
+      "The score is an uncalibrated logit, not a probability of synthetic speech or of fraud.",
+      "Authenticity says nothing about identity or intent."
+    ],
+    "latency_ms": 764.1
+  },
+  "assessment": {
+    "analysis_id": "f3d5d42740a2",
+    "authenticity_status": "UNCERTAIN",
+    "semantic_risk": "NONE",
+    "caution_level": "LOW_RISK",
+    "confidence_status": "MEDIUM",
+    "policy_rule_id": "F8",
+    "evidence_items": [],
+    "available_detectors": [
+      "AASIST-L",
+      "speech_to_text",
+      "semantic"
+    ],
+    "unavailable_detectors": [],
+    "limitations": [
+      "Acoustic authenticity result is degraded or uncertain.",
+      "Transparent rule-based analysis; novel or indirect wording may be missed.",
+      "Depends on transcription accuracy."
+    ],
+    "recommended_actions": [
+      "No strong warning signs were found. Normal care still applies."
+    ]
+  },
+  "quality": {
+    "audio_id": "s1",
+    "source_type": "DEMO_LIVE",
+    "duration_seconds": 7.0,
+    "sample_rate": 16000,
+    "channels": 1,
+    "file_size": 224044,
+    "detected_format": "WAV/PCM16",
+    "clipping_ratio": 0.0,
+    "silence_ratio": 0.20285714285714285,
+    "rms_dbfs": -24.39,
+    "speech_seconds": 5.58,
+    "quality_status": "GOOD",
+    "quality_notes": []
+  },
+  "semantic_categories": [],
+  "timings_ms": {
+    "ingest": 5.891499982681125,
+    "acoustic": 764.3237999873236,
+    "stt": 1994.604800012894,
+    "semantic_fusion": 0.4670999478548765,
+    "guidance": 2028.9781999890693
+  }
+}
